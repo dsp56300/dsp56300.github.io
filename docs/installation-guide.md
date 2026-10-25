@@ -55,14 +55,14 @@ The Plugin Manager downloads our emulators and puts every plugin format into the
 
 | Format | Windows | macOS | Linux |
 | --- | --- | --- | --- |
-| VST3 | `C:\Program Files\Common Files\VST3` | `~/Library/Audio/Plug-Ins/VST3` | `~/.vst3` |
-| VST2 | `C:\Program Files\VSTPlugins` | `~/Library/Audio/Plug-Ins/VST` | `~/.vst` |
-| CLAP | `C:\Program Files\Common Files\CLAP` | `~/Library/Audio/Plug-Ins/CLAP` | `~/.clap` |
-| LV2 | `C:\Program Files\Common Files\LV2` | `~/Library/Audio/Plug-Ins/LV2` | `~/.lv2` |
-| AU | | `~/Library/Audio/Plug-Ins/Components` | |
+| VST3 | `C:\Program Files\Common Files\VST3` | `/Library/Audio/Plug-Ins/VST3` | `~/.vst3` |
+| VST2 | `C:\Program Files\VSTPlugins` | `/Library/Audio/Plug-Ins/VST` | `~/.vst` |
+| CLAP | `C:\Program Files\Common Files\CLAP` | `/Library/Audio/Plug-Ins/CLAP` | `~/.clap` |
+| LV2 | `C:\Program Files\Common Files\LV2` | `/Library/Audio/Plug-Ins/LV2` | `~/.lv2` |
+| AU | | `/Library/Audio/Plug-Ins/Components` | |
 | Programs | `C:\Program Files\The Usual Suspects` | `~/Applications` | `~/.local/bin` |
 
-These are the folders DAWs scan by default. If yours uses others, change them in **Preferences**.
+These are the folders DAWs scan by default. If yours uses others, change them in **Preferences**. On macOS the Plugin Manager may ask for your password to write into `/Library`; plugins it installed into `~/Library/Audio/Plug-Ins` before keep being updated there.
 
 ### If something goes wrong
 
@@ -98,7 +98,7 @@ You do not need the Plugin Manager. Every emulator's [download page](/downloads)
 
 1. Unpack the archive of each plugin format you want.
 2. **macOS only:** double-click the `macsetup_<emulator>.command` file that comes with the plugin. The plugins are not signed, and without this step macOS refuses to load them. Do this again after every update.
-3. Copy the plugin into the plugin folder of its format: the folders [listed above](#where-the-plugins-go), or the system-wide ones (`/Library/Audio/Plug-Ins/…` on macOS, `/usr/local/lib/vst3` and so on on Linux).
+3. Copy the plugin into the plugin folder of its format: the folders [listed above](#where-the-plugins-go), or the other ones DAWs scan (`~/Library/Audio/Plug-Ins/…` on macOS, `/usr/local/lib/vst3` and so on on Linux).
 
 ## Linux: install and update with our package repositories
 
