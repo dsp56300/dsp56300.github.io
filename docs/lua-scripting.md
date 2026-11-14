@@ -52,10 +52,13 @@ These globals are available in all Lua scripts and event handlers:
 |--------|------|-------------|
 | `document` | ElementDocument | The current RML document. Use for DOM access like `document:GetElementById()`. |
 | `params` | table | Parameter API for reading/writing synth parameters and subscribing to changes. |
-| `midi` | table | Live note on/off events. |
+| `midi` | table | Live note on/off events, the current pitch bend and channel pressure. |
+| `leds` | table | Front panel LEDs of the emulated device. |
+| `audio` | table | Levels of the output channels, for meters. |
 | `Log` | table | RmlUi logging. Use `Log.Message(Log.logtype.info, "message")`. |
 | `rmlui` | table | RmlUi core API (contexts, font loading, etc.). |
 | `skinvars` | table | Storage for the skin's own state, per instance or shared by all of them. |
+| `rom` | table | The ROMs the product can switch between, the selected one, and switching. |
 
 ## Parameter API
 
@@ -133,6 +136,32 @@ local id = params.onPartChanged(function(newPart)
 end)
 ```
 
+### Lock Regions
+
+The regions of the right-click menu's "Lock Regions" submenu. A locked region keeps its values when a patch is loaded into its part.
+
+```lua
+-- All regions, sorted by id like the menu: { {id = "oscA", name = "Oscillator 1"}, ... }
+for _, region in ipairs(params.getRegions()) do
+  Log.Message(Log.logtype.info, region.id .. " = " .. region.name)
+end
+
+-- Query and change a lock; the region is given by its id or by its name as the menu shows it
+local locked = params.isRegionLocked("oscA")        -- current part
+local locked = params.isRegionLocked("Filters", 3)  -- part 3
+params.setRegionLocked("oscA", true)                -- current part
+params.setRegionLocked("Oscillator 1", false, 3)
+
+-- Get told whenever a lock changes, from the menu, from a script or from anywhere else
+local id = params.onRegionLockChanged(function(regionId, locked, part)
+  -- regionId: the region's id even if it was locked by name
+  -- part:     0-based, for every part, not only the current one
+end)
+params.removeListener(id)
+```
+
+A region that is not known raises a Lua error. Some regions combine others, such as `filters`: locking it locks the parameters of its subregions, but `isRegionLocked("filterA")` stays false, the same way the menu shows it.
+
 ## Frame Events
 
 Anything that has to keep moving by itself --- an oscilloscope, a VU meter, a scrolling marquee --- needs a clock, because parameter callbacks only fire when a value changes. A document receives a `frame` event once per rendered frame if, and only if, it declares an `onframe` handler on its `<body>`:
@@ -195,6 +224,70 @@ Callbacks run on the UI thread even though the notes arrive on the audio thread,
 
 Only note on and note off are reported. Control changes, pitch bend and aftertouch are not, because a mod wheel or an automation lane produces them by the thousand and a skin cannot keep up with that on the UI thread.
 
+### Pitch Bend and Channel Pressure
+
+Pitch bend and channel pressure are not reported either, but their current value can be read at any time, typically from a frame event:
+
+```lua
+function onFrame(event)
+  local bend = midi.getPitchBend(1)              -- channel 1: -8192 to 8191, 0 is the centre
+  local pressure = midi.getChannelPressure(1)    -- channel 1: 0-127
+
+  document:GetElementById("wheel").style.top = tostring(100 - bend / 8192 * 80) .. "dp"
+end
+```
+
+Both hold the last value received on that channel, from the host, a connected controller or the plugin's own editor --- the same sources the note callbacks see. A Reset All Controllers message (controller 121) returns both to 0. Channels count from 1 to 16; any other channel returns `nil`.
+
+They are kept per MIDI channel, not per part. To follow a part, read the MIDI channel it listens on from its parameters. Poly pressure (per note) is not tracked. Reading them is cheap enough to do every frame.
+
+## Front Panel LEDs
+
+The `leds` table gives the LEDs of the emulated device as the firmware drives them:
+
+```lua
+function onFrame(event)
+  local lfo1 = leds.get("lfo1")   -- 0 is off, 1 fully lit, nil if the device has no such LED
+  if lfo1 then
+    document:GetElementById("myLed").style.opacity = tostring(lfo1 ^ 0.2)
+  end
+end
+```
+
+The value is linear: the share of time the LED is lit. The LEDs the plugin draws itself show `value ^ 0.2`, which looks closer to the hardware; raise to that power to match them.
+
+| Product | LEDs |
+|---------|------|
+| Osirus | `lfo1`, `lfo2` (the LFO 2/3 LED) |
+| OsTIrus, Virus TI / TI2 | `lfo1`, `lfo2`, `lfo3`, `logo` |
+| OsTIrus, Virus TI Snow | `logo` (it pulses with the tempo) |
+
+An LFO LED follows the LFO's waveform and rate, which makes it a cheap way to animate something in time with an LFO. The value is updated once per audio block. Products not listed have no LEDs here yet and return `nil` for every name.
+
+## Output Levels
+
+The `audio` table gives the levels of the plugin's output channels, for meters:
+
+```lua
+local count = audio.getOutputCount()        -- number of output channels, 0 before audio was processed
+local peak, rms = audio.getOutputLevel(0)   -- channel 0, the first output's left channel
+```
+
+Both levels are linear, 1.0 is full scale (`20 * math.log(peak, 10)` gives dBFS). The peak holds the highest sample and then falls by 20 dB in 1.5 seconds; the RMS is averaged over about 300 ms. A channel that does not exist returns `nil`. Channels count from 0 across all outputs, two per stereo output, so a part routed to its own output is metered there.
+
+Read them from a frame event, which runs once per rendered frame:
+
+```lua
+function onFrame(event)
+  local peak, rms = audio.getOutputLevel(0)
+  if peak then
+    document:GetElementById("meterL").style.width = tostring(math.floor(peak * 300)) .. "dp"
+  end
+end
+```
+
+Levels are only measured while a skin reads them: the first `getOutputLevel` call turns the measurement on, so the levels start to move with the next audio block. A skin that never calls it costs nothing on the audio thread.
+
 
 ## Skin Variables
 
@@ -245,6 +338,49 @@ skinvars.remove("theme", "global")
 ```
 
 Global variables are written to the plugin's config XML as soon as they change, one key per variable, prefixed `skinvar_`.
+
+
+## ROM Selection
+
+The `rom` table gives the ROMs a product can switch between --- the same list the ROM selector of the stock skins shows --- and switches between them:
+
+```lua
+for i, name in ipairs(rom.getNames()) do       -- the index of a ROM is i - 1
+  Log.Message(Log.logtype.info, (i - 1) .. ": " .. name)
+end
+
+local name, index = rom.getSelected()          -- the running ROM, index 0-based, nil if there is no list
+
+local ok = rom.select("firmware (TI2)")        -- as getNames() lists it, or rom.select(1)
+```
+
+Selecting another ROM starts the device again with it, keeping the current patches, so it takes a moment. `select` returns false if there is no such ROM or the device does not start with it; the previous ROM keeps running then.
+
+### Reacting to ROM Changes
+
+```lua
+local id = rom.onChange(function(name, index)
+  document:GetElementById("romName").inner_rml = name
+end)
+
+rom.removeListener(id)
+```
+
+The callback runs whenever another ROM gets selected: from the ROM selector, from `rom.select`, or because the host loaded a project that uses another one. It also runs when Reboot Device found new ROMs, with the list grown and the selection unchanged. It does not run for the ROM that is selected when it is registered; read that one with `rom.getSelected()`.
+
+The selected ROM is saved with the project, per instance, so a skin does not have to store it. To remember something across instances, such as the ROM a skin should offer first, keep its name in a global skin variable:
+
+```lua
+rom.onChange(function(name)
+  skinvars.set("lastRom", name, "global")
+end)
+```
+
+| Product | ROMs |
+|---------|------|
+| Osirus, OsTIrus | every Virus ROM found, named by file and model, such as `firmware (TI2)` |
+| JE-8086 | every JP-8000 and JP-8080 ROM found |
+| Nodal Red 2x, Vavra, Xenia | none, they run the one ROM they find: `getNames()` is empty, `getSelected()` is nil, `select` returns false and the callback never runs |
 
 
 ## DOM Manipulation
