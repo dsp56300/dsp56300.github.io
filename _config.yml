@@ -1,5 +1,7 @@
 title: The Usual Suspects
 description: Digitally Preserving Classic Synthesizers through Emulation
+url: "https://theusualsuspects.io"
+baseurl: ""
 github_username: dsp56300
 repository: dsp56300/gearmulator
 show_downloads: false
@@ -7,6 +9,8 @@ show_downloads: false
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme
+- jekyll-sitemap
+- jekyll-redirect-from
 
 navigation:
   - title: Downloads

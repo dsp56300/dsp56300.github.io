@@ -89,6 +89,45 @@ body {
   height: 100%;
 }
 
+.demo-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.demo-video-grid iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 480px) {
+  .demo-video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.supported-devices {
+  width: 100%;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  border-collapse: collapse;
+}
+
+.supported-devices caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 0.35rem;
+}
+
+.supported-devices th,
+.supported-devices td {
+  padding: 0.25rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #444;
+}
+
 .banner-video {
   display: block;
   width: 100%;

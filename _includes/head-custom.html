@@ -1,1 +1,18 @@
 <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
+{% if page.package == 'TheUsualSuspects-88emuPlayer-Standalone' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "88emuPlayer",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "image": {{ page.image | absolute_url | jsonify }},
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": ["Windows", "macOS", "Linux"],
+  "downloadUrl": {{ page.url | append: '#download' | absolute_url | jsonify }},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "author": {"@type": "Organization", "name": "The Usual Suspects"}
+}
+</script>
+{% endif %}

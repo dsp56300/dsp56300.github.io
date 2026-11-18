@@ -1,5 +1,9 @@
 ---
-title: "88EmuPlayer Downloads"
+title: "88emuPlayer – Roland MT-32, SC-55 and SC-88 emulator"
+description: "Play game soundtracks on an emulated Roland MT-32, SC-55 or SC-88. Download 88emuPlayer for Windows, macOS and Linux, hear the modules and connect your game."
+image: /images/products/88emuplayer.jpg
+redirect_from: /downloads/88emu
+redirect_from: /downloads/mt32emu
 layout: default
 permalink: /downloads/88emuplayer
 package: TheUsualSuspects-88emuPlayer-Standalone
@@ -18,37 +22,31 @@ downloads:
     file: Linux_aarch64.zip
 ---
 
-```
- █████╗  █████╗ ███████╗███╗   ███╗██╗   ██╗██████╗ ██╗      █████╗ ██╗   ██╗███████╗██████╗ 
-██╔══██╗██╔══██╗██╔════╝████╗ ████║██║   ██║██╔══██╗██║     ██╔══██╗╚██╗ ██╔╝██╔════╝██╔══██╗
-╚█████╔╝╚█████╔╝█████╗  ██╔████╔██║██║   ██║██████╔╝██║     ███████║ ╚████╔╝ █████╗  ██████╔╝
-██╔══██╗██╔══██╗██╔══╝  ██║╚██╔╝██║██║   ██║██╔═══╝ ██║     ██╔══██║  ╚██╔╝  ██╔══╝  ██╔══██╗
-╚█████╔╝╚█████╔╝███████╗██║ ╚═╝ ██║╚██████╔╝██║     ███████╗██║  ██║   ██║   ███████╗██║  ██║
- ╚════╝  ╚════╝ ╚══════╝╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
-```
-{: .ascii-banner}
+# 88emuPlayer: a MIDI sound module emulator for retro games
+
+Low-level, performant and accurate emulation for the Roland **MT-32**, **CM-32L**, **CM-64**, **SC-55**, **SC-88**, **SC-88pro**, **SC-8850** and more!
+
+Since it's derived from silicon analysis and it run the original firmware, it's the **most accurate emulation around**, while being still performant even on older machines.
 
 <video class="banner-video" width="1048" height="360" autoplay muted loop playsinline poster="/images/pages/88emuplayer/intro.jpg">
   <source src="/images/pages/88emuplayer/intro.mp4" type="video/mp4">
 </video>
 
-88Emu emulates the hardware inside most Sound Canvas modules, MT-32 and related earlier sound generators, used for retro gaming and DTM. It runs the original firmware on emulated CPUs and sound chips, including the firmware's instrument selection, voice allocation, effects, MIDI handling and front-panel behavior. You supply the ROM images; they are not included.
+<table class="supported-devices">
+  <caption>Supported devices</caption>
+  <tbody>
+    <tr><th scope="row">MT-32 family</th><td>MT-32 1.x, MT-32 2.x, MT-100, CM-32L, LAPC-I firmware, CM-32LN, CM-32P, CM-64, PRO-E</td></tr>
+    <tr><th scope="row">U family</th><td>MV-30</td></tr>
+    <tr><th scope="row">SC-55 family</th><td>SC-55, SC-55mkII, SC-155, SC-155mkII, SCC-1A, SCB-55, SC-55st, CM-300, SCC-1, RLP-3237</td></tr>
+    <tr><th scope="row">SC-88 family</th><td>SC-88, SC-88VL, SC-88Pro, SK-88Pro, SC-880, G-800, VE-GS Pro, SC-8820, SC-8850</td></tr>
+    <tr><th scope="row">JV/XV family</th><td>JV-1080, XV-3080</td></tr>
+  </tbody>
+</table>
 
-88EmuPlayer is NOT a DAW-compatible plugin, but instead a standalone application for playing MIDI files and using those devices from a MIDI keyboard, sequencer or game. 88EmuCli uses the same emulation to render files to WAV offline using a command line interface, without having to wait for the song to play in real time.
+<a id="emulator-downloads-links"></a>
 
-Please read the provided [README](https://github.com/dsp56300/gearmulator/blob/main/doc/88emu_readme.md) and these instructions carefully.
-
-> Is 88Emu ever gonna be released as DAW plugin?
-
-Yes, soon.
-
-## Demo Video
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LFDmDiaVk8o?si=VaIKvNQEK_FElAU9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="margin: 3em auto; display: block"></iframe>
-
-## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Emulator Downloads Links  
-
-88EmuPlayer (Roland Sound Canvas, MT-32 and related synths), latest version<span data-release-version></span>:  
+## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download 88emuPlayer
+{: #download}
   
 <div class="download-buttons" data-package="{{ page.package }}">
 {%- for d in page.downloads %}
@@ -56,9 +54,13 @@ Yes, soon.
 {%- endfor %}
 </div>
 
-Other package formats (`.deb`, `.rpm`) are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>.  
-  
-Older versions can be found on our [GitHub Releases Page](https://github.com/dsp56300/gearmulator/releases).
+Other package formats (`.deb`, `.rpm`) are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>. Older versions can be found on our [GitHub Releases Page](https://github.com/dsp56300/gearmulator/releases).
+
+Please read the provided [README](https://github.com/dsp56300/gearmulator/blob/main/doc/88emu_readme.md) and these instructions carefully.
+
+**For further information, resources, discussion, and support of our plugins including the absolute latest beta versions (including the most current features and fixes) please visit our [Discord](https://discord.com/invite/WJ9cxySnsM).**
+
+> *This software wouldn't have been possible without the previous efforts of NukeYKT (LA32 and GP chip core, LCD emulator), MAME (reference CPU cores) and many other people that collaborated in the reverse engineering, development and testing effort. Thanks!*
 
 <script>
 // Point the buttons at the newest release that actually carries these packages,
@@ -123,9 +125,14 @@ Older versions can be found on our [GitHub Releases Page](https://github.com/dsp
 })();
 </script>
 
-**For further information, resources, discussion, and support of our plugins including the absolute latest beta versions (including the most current features and fixes) please visit our [Discord](https://discord.com/invite/WJ9cxySnsM).**
+## Demo Videos
 
-> *This software wouldn't have been possible without the previous efforts of NukeYKT (LA32 and GP chip core, LCD emulator), MAME (reference CPU cores) and many other people that collaborated in the reverse engineering, development and testing effort. Thanks!*
+<div class="demo-video-grid">
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/LFDmDiaVk8o?si=VaIKvNQEK_FElAU9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/1iogjyjmRms" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/grLJ80aV8dY?si=bSqkoSYiAV1lQeFl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/9GqdFsza-t0?si=13o8Q_k1KFGJO-gY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ## Usage Guide
 
@@ -149,10 +156,6 @@ You can then configure your MIDI inputs and audio outputs in Settings, open/drag
 You can use 88EmuPlayer for playing older games that use MT-32/CM-32L, CM-64, General MIDI or GS music.
 
 To achieve this you will need to route the MIDI output of your game or emulator (such as DOSBox, ScummVM or Neko Project) into 88EmuPlayer. If you are in a MacOS or Linux system, an option is available to create a "Virtual MIDI port", so that 88EmuPlayer can already show up as available option in the MIDI configuration of your emulator. If you are in a Windows based system, though, you will need to use a 3rd party software for that, such as [LoopBe1](https://www.nerds.de/en/loopbe1.html) or [loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html).
-
-Here you can see for example 88EmuPlayer accurately emulating the sound of the the CM-64 (previously unemulated), using MAME as Sharp X68000 emulator.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1iogjyjmRms" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="margin: 3em auto; display: block"></iframe>
 
 ### Part Editor
 
