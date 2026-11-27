@@ -1,10 +1,10 @@
 <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
-{% if page.package == 'TheUsualSuspects-88emuPlayer-Standalone' %}
+{% if page.software_name %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "88emuPlayer",
+  "name": {{ page.software_name | jsonify }},
   "url": {{ page.url | absolute_url | jsonify }},
   "description": {{ page.description | jsonify }},
   "image": {{ page.image | absolute_url | jsonify }},

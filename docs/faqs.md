@@ -20,7 +20,7 @@ permalink: /docs/faqs
 - [Vavra VST/AU/CLAP/LV2 FAQ (Waldorf microQ)](#vavra-vstauclaplv2-faq-waldorf-microq)
 - [Xenia VST/AU/CLAP/LV2 FAQ (Waldorf microWAVE 2/XT)](#xenia-vstauclaplv2-faq-waldorf-microwave-2xt)
 - [NodalRed2x VST/AU/CLAP/LV2 FAQ (Clavia Nord Lead 2x)](#nodalred2x-vstauclaplv2-faq-clavia-nord-lead-2x)
-- [JE8086 VST/AU/CLAP/LV2 FAQ (Roland JP-8000/JP-8080)](#je8086-vstauclaplv2-faq-roland-jp-8000-and-soon-jp-8080)
+- [JE8086 VST/AU/CLAP/LV2 FAQ (Roland JP-8000/JP-8080)](#je8086-vstauclaplv2-faq-roland-jp-8000jp-8080)
 
 ## General FAQ
 
@@ -50,39 +50,42 @@ A: The goal of this project is to preserve various digital musical instruments a
 | Korg MS2000 | Motorola 56362 | x1 |  |
 | Korg Microkorg | Motorola 56362 | x1 |  |
 | Roland JP8000 | Roland ESP | x4 | released |
-| Roland JP8080 | Roland ESP | x5 | development |
+| Roland JP8080 | Roland ESP | x5 | released |
 | Roland JD-990 | 1x Roland EP   1x Roland TVF   2x Roland CSP | x4 | alpha release |
-| Roland SDX/SRV/SDE-330 | Roland CSP | x2 | development |
+| Roland SDX/SRV/SDE-330 | Roland CSP | x2 | released |
 | Roland SC-88/Pro/8850 | Roland XP | x1 | released |
 | Roland JV-2080 | Roland XP + Roland CSP | x2 | development |
 | Roland XV-3080 | 2x Roland XP | x2 | released |
 | Roland D-110 | Roland LA32 | x2 | development |
 | Roland MT-32/CM-64 | Roland LA32 | x2 | development |
-| Roland U-220 | 1x Roland LP   1x Roland RCC | x2 | research |
-| Roland D-70 | 1x Roland LP   1x Roland TVF   1x Roland RCC | x3 | research |
+| Roland U-220 | 1x Roland LP   1x Roland RCC | x2 | development |
+| Roland R-8M | 1x Roland LP | x1 | development |
+| Roland D-70 | 1x Roland LP   1x Roland TVF   1x Roland RCC | x3 | development |
 | Roland V-Synth | Roland ESP | x1 | research |
 | Roland VP-9000 | Roland ESP + Motorola 56362 | x2 | research |
-| Roland RSP-550 | Roland DSP | x2 | research |
+| Roland RSP-550 | Roland DSP | x2 | development |
 | Roland RSS-10 | Roland ESP | x1 | research |
-| BOSS SE-70 | Roland CSP | x1 | development |
+| Roland DEP-5 | 1x Fujitsu MB87126   1x Fujitsu MB654119 | x2 | released |
+| Roland RE-3 | Fujitsu MB87126 | x1 | released |
+| Roland R-880 | Fujitsu MB87427 | x4 | research |
+| BOSS SE-70 | Roland CSP | x1 | released |
 | BOSS SX-700 | Roland ESP | x1 | development |
 | BOSS GT-5 | Roland ESP | x1 | research |
-| BOSS VF-5 | Roland ESP | x1 | research |
+| BOSS VF-1 | Roland ESP | x1 | development |
 | Ensoniq VFX/VFXsd/SD-1 | 1x Ensoniq OTIS   1x Ensoniq ES5510 | x2 | development |
 | Ensoniq DP/4 DP/4+ | Ensoniq ES5510 | x4 | development |
 | Ensoniq TS-10/12 | 1x Ensoniq OTTO   1x Ensoniq ES5510 | x2 | development |
 | Ensoniq MR-Rack | 2x Ensoniq OTTO   1x Ensoniq ES5511 | x3 | development |
+| Ensoniq Fizmo | 1x Ensoniq OTTO48   1x Ensoniq ES5511 | x3 | development |
 | Yamaha VL-1 | Yamaha DSP-V |  | research |
 | Yamaha EX-5 | Yamaha SWP30 |  | research |
 | Yamaha SY-99 |  |  | research |
+| Yamaha SPX-90 |  |  | research |
 | Yamaha AN1x | Yamaha VOP + MEG |  | research |
+| PPG Wave 2.3 |  |  | research |
 
 
-*
 
-Various DSPs used in Synthesizers
-
-*
 **Q: What platforms are supported?**
 
 A: Plugins are available for Windows, MacOS and Linux. The supported plugins formats are VST2, VST3, AU, CLAP, and LV2. Supported CPUs are x86_64 and ARM64/aarch64 (including Apple Silicon "M" series processors).

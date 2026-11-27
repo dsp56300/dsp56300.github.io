@@ -2,10 +2,12 @@
 title: "88emuPlayer – Roland MT-32, SC-55 and SC-88 emulator"
 description: "Play game soundtracks on an emulated Roland MT-32, SC-55 or SC-88. Download 88emuPlayer for Windows, macOS and Linux, hear the modules and connect your game."
 image: /images/products/88emuplayer.jpg
-redirect_from: /downloads/88emu
-redirect_from: /downloads/mt32emu
+redirect_from:
+  - /downloads/88emu
+  - /downloads/mt32emu
 layout: default
 permalink: /downloads/88emuplayer
+software_name: 88emuPlayer
 package: TheUsualSuspects-88emuPlayer-Standalone
 downloads:
   - label: Windows

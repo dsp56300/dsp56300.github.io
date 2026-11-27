@@ -69,9 +69,26 @@ async function fetchRelease(version) {
     return apiResp;
 }
 
+// TheUsualSuspects-<Product>[-<FORMAT>]-<version>-<os>.<package>
+// A product name can contain dashes (OL-3S, Triplex-R-330), so the name is read from the right.
+const ASSET_NAME = /^TheUsualSuspects-(.+?)(?:-([A-Za-z0-9]+))?-(\d+(?:\.\d+)+)-([A-Za-z0-9_]+)\.[A-Za-z0-9]+$/;
+
 function parseAssets(data) {
     return data.assets.map(a => {
         const name = a.name;
+        const m = ASSET_NAME.exec(name);
+        if (m) {
+            let product = m[1];
+            let format = m[2] || '';
+            // A dashed product without a format, e.g. Triplex-R-330-2.2.29-win64.zip
+            if (format && !VALID_FORMATS.has(format)) {
+                product += '-' + format;
+                format = '';
+            }
+            return { name, url: a.browser_download_url, product, format, os: m[4] };
+        }
+
+        // Older naming schemes
         const parts = name.split('-');
 
         const product = parts[1] || '';

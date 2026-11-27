@@ -23,7 +23,7 @@ permalink: /docs/patch-manager
 
 The **Patch Manager** is the central hub for organizing, browsing, and managing presets across all Gearmulator emulations. It replaces the earlier Preset Browser with a modern database-driven approach — instead of navigating banks and files on disk, you work with **categories**, **tags**, and **favourites** to find and organize your sounds.
 
-The Patch Manager is part of the plugin itself and can be accessed by clicking **Presets** (Osirus), **Patches** (Vavra), or **Browser** (OsTIrus, Xenia, NodalRed2x, JE-8086) depending on which emulator you are using.
+The Patch Manager is part of the plugin itself and can be accessed by clicking **Presets** (Osirus), **Patches** (Vavra), or **Browser** (OsTIrus, Xenia, NodalRed2x, JE-8086, OL-3S, Triplex) depending on which emulator you are using.
 
 ![](/images/posts/patch-manager-introduction/image-11.png)
 
@@ -55,6 +55,9 @@ The Patch Manager can import presets from a wide range of file formats:
 - `.syx` / `.mid` — JP-8000/8080 Patch and Performance dumps
 - `.pat` — JP-8000/8080 Patch files
 - `.pfm` — JP-8000/8080 Performance files
+
+**Triplex (Roland SRV-330 / SDE-330 / SDX-330):**
+- `.syx` — patch and bulk dumps of the unit
 
 ## Data Sources
 
