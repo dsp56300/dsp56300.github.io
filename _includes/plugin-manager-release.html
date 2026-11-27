@@ -1,6 +1,6 @@
 <script>
-// Shared by the home page banner and /downloads/plugin-manager: which Plugin Manager
-// build suits this visitor, and where the newest one is.
+// Shared by the download buttons across the site: which build suits this visitor, and
+// where the newest file of a product is.
 window.tusPluginManager = window.tusPluginManager || (function () {
   var platforms = {
     win64: { label: 'Windows', guide: 'windows' },
@@ -27,26 +27,45 @@ window.tusPluginManager = window.tusPluginManager || (function () {
     }, function () { return 'Linux_x86_64'; });
   }
 
-  // versions.json is kept current by the refresh-release-cache workflow, newest first
-  var latestVersion = null;
-  function latest() {
-    if (!latestVersion) {
-      latestVersion = fetch('{{ "/builds/versions.json" | relative_url }}').then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        return r.json();
-      }).then(function (versions) {
-        if (!versions[0]) throw new Error('no release');
-        return versions[0];
-      });
-    }
-    return latestVersion;
+  function getJson(path) {
+    return fetch(path).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
   }
 
-  function url(version, file) {
+  // Both are kept current by the refresh-release-cache workflow: latest.json names the
+  // newest release that carries each product, versions.json lists every release newest first.
+  var manifest = null;
+  var newest = null;
+  function versionOf(product) {
+    if (!manifest) manifest = getJson('{{ "/builds/latest.json" | relative_url }}').catch(function () { return {}; });
+    return manifest.then(function (versions) {
+      if (versions[product]) return versions[product];
+      if (!newest) {
+        newest = getJson('{{ "/builds/versions.json" | relative_url }}').then(function (list) {
+          if (!list[0]) throw new Error('no release');
+          return list[0];
+        });
+      }
+      return newest;
+    });
+  }
+
+  // TheUsualSuspects-<product>[-<format>]-<version>-<os>.zip, as every release names them
+  function assetUrl(version, product, format, os) {
     return 'https://github.com/dsp56300/gearmulator/releases/download/' + version +
-      '/TheUsualSuspects-PluginManager-' + version + '-' + file + '.zip';
+      '/TheUsualSuspects-' + product + (format ? '-' + format : '') + '-' + version + '-' + os + '.zip';
   }
 
-  return { platforms: platforms, detect: detect, latest: latest, url: url };
+  return {
+    platforms: platforms,
+    detect: detect,
+    versionOf: versionOf,
+    assetUrl: assetUrl,
+    // The Plugin Manager itself
+    latest: function () { return versionOf('PluginManager'); },
+    url: function (version, os) { return assetUrl(version, 'PluginManager', null, os); }
+  };
 })();
 </script>

@@ -1,18 +1,7 @@
 <div class="products">
   <p class="products-intro">Free, accurate and open-source emulations of classic digital instruments, running the original firmware on emulated DSPs.</p>
 
-  <aside class="plugin-manager-callout" aria-label="TUS Plugin Manager">
-    <div class="plugin-manager-callout-text">
-      <h2>Easier download, install and upgrades</h2>
-      <p>Get the <strong>TUS Plugin Manager</strong>: all our plugins ready to play with one click.</p>
-    </div>
-    <div class="plugin-manager-callout-actions">
-      <a class="btn download-btn" id="plugin-manager-download" href="{{ '/downloads/plugin-manager' | relative_url }}"><span class="inline-icon inline-icon-download" aria-hidden="true"></span><span class="plugin-manager-download-label">Download the Plugin Manager</span></a>
-      <p class="plugin-manager-callout-links" id="plugin-manager-other" hidden>
-        <a href="{{ '/downloads/plugin-manager#download' | relative_url }}">Other platforms</a>
-      </p>
-    </div>
-  </aside>
+  {% include plugin-manager-callout.html tagline=true %}
 
   <nav class="products-filter" aria-label="Filter products by category">
     <button type="button" class="active" data-filter="all">All</button>
@@ -50,8 +39,6 @@
   {% endfor %}
 </div>
 
-{% include plugin-manager-release.html %}
-
 <script>
   (function () {
     var buttons = document.querySelectorAll('.products-filter button');
@@ -64,17 +51,6 @@
           s.hidden = filter !== 'all' && s.getAttribute('data-category') !== filter;
         });
       });
-    });
-
-    // On a system we have a build for, the Plugin Manager button opens its page with
-    // ?download=, which starts the download there, next to the steps for starting it.
-    // Phones, tablets and anything unrecognised just get the page.
-    window.tusPluginManager.detect().then(function (file) {
-      if (!file) return;
-      var button = document.getElementById('plugin-manager-download');
-      button.href = '{{ "/downloads/plugin-manager" | relative_url }}?download=' + file;
-      button.querySelector('.plugin-manager-download-label').textContent = 'Download for ' + window.tusPluginManager.platforms[file].label;
-      document.getElementById('plugin-manager-other').hidden = false;
     });
 
     document.querySelectorAll('.product-card video').forEach(function (video) {

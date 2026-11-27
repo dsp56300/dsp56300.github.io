@@ -41,7 +41,7 @@
     </header>
 
     <div class="container">
-      <section id="main_content">
+      <section id="main_content"{% if page.url contains '/downloads/' %} class="download-page"{% endif %}>
         {{ content }}
       </section>
     </div>

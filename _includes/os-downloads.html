@@ -1,0 +1,47 @@
+{%- comment -%}
+A row of direct download buttons, one per system, for a product that has a single archive per
+system (a performance test, a tool, a standalone program, the Plugin Manager):
+
+  {% include os-downloads.html product="OsirusTestConsole" %}
+  {% include os-downloads.html product="88emuPlayer" format="Standalone" %}
+
+The visitor's own system comes first, as "Download for macOS" in the filled style. Without
+JavaScript every button opens the downloads page filtered to the product and system; with it,
+the buttons link straight to the file of the newest release that carries the product
+(builds/latest.json).
+{%- endcomment -%}
+{%- assign systems = "win64:Windows,MacOS:macOS,Linux_x86_64:Linux x64,Linux_aarch64:Linux aarch64" | split: "," -%}
+<div class="download-buttons os-download-buttons" data-product="{{ include.product }}"{% if include.format %} data-format="{{ include.format }}"{% endif %}>
+{%- for system in systems %}{% assign s = system | split: ":" %}
+  <a class="btn download-btn" data-os="{{ s[0] }}" href="/builds/downloads?product={{ include.product | url_encode }}&amp;format={{ include.format | default: 'All' }}&amp;os={{ s[0] }}"><span class="inline-icon inline-icon-download" aria-hidden="true"></span><span class="download-label">{{ s[1] }}</span></a>
+{%- endfor %}
+</div>
+{%- unless tus_release_script %}{% assign tus_release_script = true %}{% include plugin-manager-release.html %}{% endunless %}
+{%- unless tus_os_downloads_script %}{% assign tus_os_downloads_script = true %}
+<script>
+// Once the page is parsed, so that rows further down than this script are handled too
+document.addEventListener('DOMContentLoaded', function () {
+  var pm = window.tusPluginManager;
+  var rows = document.querySelectorAll('.os-download-buttons[data-product]');
+  Array.prototype.forEach.call(rows, function (row) {
+    var product = row.getAttribute('data-product');
+    var format = row.getAttribute('data-format');
+    pm.versionOf(product).then(function (version) {
+      Array.prototype.forEach.call(row.querySelectorAll('[data-os]'), function (button) {
+        button.href = pm.assetUrl(version, product, format, button.getAttribute('data-os'));
+      });
+    }).catch(function () { /* keep the links to the downloads page */ });
+  });
+  pm.detect().then(function (os) {
+    if (!os) return;
+    Array.prototype.forEach.call(rows, function (row) {
+      var button = row.querySelector('[data-os="' + os + '"]');
+      var label = button.querySelector('.download-label');
+      label.textContent = 'Download for ' + label.textContent;
+      button.classList.add('download-btn-yours');
+      row.insertBefore(button, row.firstElementChild);
+    });
+  });
+});
+</script>
+{%- endunless %}

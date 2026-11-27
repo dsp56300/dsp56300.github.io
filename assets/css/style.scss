@@ -61,6 +61,15 @@ nav .btn {
   margin-top: 1em;
 }
 
+/* Download pages are long and made of distinct sections: give each more room */
+#main_content.download-page h2 {
+  margin-top: 3.2em;
+}
+
+#main_content.download-page h3 {
+  margin-top: 1.8em;
+}
+
 li + li {
   margin-top: 1em;
 }
@@ -291,6 +300,85 @@ blockquote .inline-icon {
   border-radius: 999px;
 }
 
+/* The visitor's own system, first in a row of per-system download buttons */
+.download-btn.download-btn-yours {
+  background: #b5e853;
+  border-color: #b5e853;
+  color: #151515;
+  text-shadow: none;
+}
+
+.download-btn.download-btn-yours:hover {
+  background: #c9f27a;
+  border-color: #c9f27a;
+  color: #151515;
+}
+
+/* Product pages with one file per system: the direct downloads, unfolded, under the banner */
+#main_content .manual-download-lead {
+  margin: 0 0 0.5em;
+}
+
+.manual-download-plain .download-buttons {
+  margin-top: 0;
+}
+
+/* Product pages: direct downloads, folded away under the Plugin Manager banner */
+.manual-download .os-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0.4em 0 0.6em;
+}
+
+.manual-download .os-tabs[hidden] {
+  display: none;
+}
+
+.manual-download .os-tabs button {
+  font: inherit;
+  font-size: 0.85em;
+  padding: 0.35em 0.9em;
+  background: transparent;
+  color: #b5e853;
+  border: 1px solid #3a4a22;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.manual-download .os-tabs button:hover {
+  border-color: #b5e853;
+}
+
+.manual-download .os-tabs button[aria-selected="true"] {
+  background: #b5e853;
+  border-color: #b5e853;
+  color: #151515;
+}
+
+.manual-download.has-tabs .os-downloads-title {
+  display: none;
+}
+
+#main_content .os-downloads-title {
+  margin: 1.2em 0 0.2em;
+}
+
+#main_content .download-product {
+  margin: 1em 0 0;
+}
+
+.manual-download .download-buttons {
+  margin: 0.4em 0 0;
+}
+
+#main_content .os-downloads-note,
+#main_content .os-downloads-more {
+  margin: 1.2em 0 0.6em;
+  font-size: 0.85em;
+  color: #aaa;
+}
+
 /* macOS first-start screenshots: a row of steps joined by arrows, stacked on phones */
 .mac-steps {
   display: grid;
@@ -457,6 +545,29 @@ blockquote .inline-icon {
 .plugin-manager-callout p {
   margin: 0;
   color: #ccc;
+}
+
+#main_content .plugin-manager-callout .plugin-manager-callout-tagline {
+  font-size: 0.85em;
+  color: #888;
+}
+
+#main_content .plugin-manager-callout p + .plugin-manager-callout-tagline {
+  margin-top: 0.4em;
+}
+
+/* A link in the text keeps the text's colour; a faint underline marks it */
+.plugin-manager-callout-text a {
+  color: inherit;
+  text-shadow: none;
+  text-decoration: underline;
+  text-decoration-color: rgba(204, 204, 204, 0.35);
+  text-underline-offset: 0.2em;
+}
+
+.plugin-manager-callout-text a:hover {
+  color: #b5e853;
+  text-decoration-color: currentColor;
 }
 
 .plugin-manager-callout-actions {

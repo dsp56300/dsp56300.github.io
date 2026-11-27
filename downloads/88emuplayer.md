@@ -8,20 +8,9 @@ redirect_from:
 layout: default
 permalink: /downloads/88emuplayer
 software_name: 88emuPlayer
-package: TheUsualSuspects-88emuPlayer-Standalone
-downloads:
-  - label: Windows
-    icon: windows
-    file: win64.zip
-  - label: macOS
-    icon: macos
-    file: MacOS.zip
-  - label: Linux x64
-    icon: linux
-    file: Linux_x86_64.zip
-  - label: Linux aarch64
-    icon: linux
-    file: Linux_aarch64.zip
+products:
+  - id: 88emuPlayer
+    formats: [Standalone]
 ---
 
 # 88emuPlayer: a MIDI sound module emulator for retro games
@@ -50,82 +39,17 @@ Since it's derived from silicon analysis and it run the original firmware, it's 
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download 88emuPlayer
 {: #download}
   
-<div class="download-buttons" data-package="{{ page.package }}">
-{%- for d in page.downloads %}
-  <a class="btn download-btn" data-file="{{ d.file }}" href="https://github.com/dsp56300/gearmulator/releases"><span class="inline-icon inline-icon-{{ d.icon }}" aria-hidden="true"></span>{{ d.label }}</a>
-{%- endfor %}
-</div>
+{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
 
-Other package formats (`.deb`, `.rpm`) are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>. Older versions can be found on our [GitHub Releases Page](https://github.com/dsp56300/gearmulator/releases).
+{% include emulator-downloads.html plugin_notes=false %}
+
+On Linux, `.deb` and `.rpm` packages are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>.
 
 Please read the provided [README](https://github.com/dsp56300/gearmulator/blob/main/doc/88emu_readme.md) and these instructions carefully.
 
 **For further information, resources, discussion, and support of our plugins including the absolute latest beta versions (including the most current features and fixes) please visit our [Discord](https://discord.com/invite/WJ9cxySnsM).**
 
 > *This software wouldn't have been possible without the previous efforts of NukeYKT (LA32 and GP chip core, LCD emulator), MAME (reference CPU cores) and many other people that collaborated in the reverse engineering, development and testing effort. Thanks!*
-
-<script>
-// Point the buttons at the newest release that actually carries these packages,
-// so a new version needs no edit here. Until the lookup answers - or if it
-// fails - the buttons fall back to the releases page.
-(function () {
-  var buttons = document.querySelector('.download-buttons[data-package]');
-  if (!buttons) return;
-
-  var prefix = buttons.getAttribute('data-package') + '-';
-  var cacheKey = 'tus-release-' + prefix;
-  var maxAge = 60 * 60 * 1000;
-
-  function apply(release) {
-    Array.prototype.forEach.call(buttons.querySelectorAll('[data-file]'), function (button) {
-      var suffix = '-' + button.getAttribute('data-file');
-      var asset = release.assets.filter(function (a) {
-        return a.name.slice(-suffix.length) === suffix;
-      })[0];
-      // A release that skips a platform hides that button rather than 404ing
-      if (asset) button.href = asset.url; else button.hidden = true;
-    });
-    Array.prototype.forEach.call(document.querySelectorAll('[data-release-page]'), function (link) {
-      link.href = 'https://github.com/dsp56300/gearmulator/releases/tag/' + release.tag;
-    });
-    Array.prototype.forEach.call(document.querySelectorAll('[data-release-version]'), function (el) {
-      el.textContent = ' ' + release.tag;
-    });
-  }
-
-  try {
-    var cached = JSON.parse(localStorage.getItem(cacheKey));
-    if (cached && Date.now() - cached.time < maxAge) {
-      apply(cached);
-      return;
-    }
-  } catch (e) { /* no cache, ask GitHub */ }
-
-  fetch('https://api.github.com/repos/dsp56300/gearmulator/releases?per_page=30')
-    .then(function (response) {
-      if (!response.ok) throw new Error(response.status);
-      return response.json();
-    })
-    .then(function (releases) {
-      var found = null;
-      releases.some(function (release) {
-        if (release.draft) return false;
-        var assets = release.assets.filter(function (a) { return a.name.indexOf(prefix) === 0; });
-        if (!assets.length) return false;
-        found = {
-          tag: release.tag_name,
-          time: Date.now(),
-          assets: assets.map(function (a) { return { name: a.name, url: a.browser_download_url }; })
-        };
-        return true;
-      });
-      if (!found) return;
-      try { localStorage.setItem(cacheKey, JSON.stringify(found)); } catch (e) { /* not fatal */ }
-      apply(found);
-    })
-    .catch(function () { /* keep the fallback links */ });
-})();
-</script>
 
 ## Demo Videos
 

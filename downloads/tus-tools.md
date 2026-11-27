@@ -1,31 +1,30 @@
 ---
-title: "TUS Tools Downloads"
+title: "TUS Tools – DSPBridge Server"
+description: "Download DSPBridge Server for Windows, macOS and Linux: run the DSP emulation of our plugins on another computer, or in another process, while the plugin in your DAW stays the editor."
 layout: default
 permalink: /downloads/tus-tools
+software_name: DSPBridge Server
+products:
+  - id: DSPBridgeServer
+    label: DSPBridge Server
+    tool: true
 ---
 
-```
-████████╗██╗   ██╗███████╗    ████████╗ ██████╗  ██████╗ ██╗     ███████╗
-╚══██╔══╝██║   ██║██╔════╝    ╚══██╔══╝██╔═══██╗██╔═══██╗██║     ██╔════╝
-   ██║   ██║   ██║███████╗       ██║   ██║   ██║██║   ██║██║     ███████╗
-   ██║   ██║   ██║╚════██║       ██║   ██║   ██║██║   ██║██║     ╚════██║
-   ██║   ╚██████╔╝███████║       ██║   ╚██████╔╝╚██████╔╝███████╗███████║
-   ╚═╝    ╚═════╝ ╚══════╝       ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚══════╝
-```
+# TUS Tools: DSPBridge Server
+
+**DSPBridge Server** runs the DSP emulation of our plugins in a separate process, on another computer or on another platform. The plugin in your DAW becomes the editor, and the sound is computed on the server. It is a small program for Windows, macOS and Linux that can host as many emulated devices as the computer's CPU and memory allow.
 
 Please read these instructions carefully to save our Discord Server from being overloaded with questions regarding the setup of these tools.
 
-## DSPBridge Downloads Links
+<a id="emulator-downloads-links"></a>
 
-DSPBridge Downloads Links
+## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download DSPBridge Server
+{: #download}
 
-DSPBridge Server latest version:  
-  
-[Win](/builds/downloads?product=DSPBridgeServer&format=All&os=win64) / [Mac](/builds/downloads?product=DSPBridgeServer&format=All&os=MacOS) / [Linux x64](/builds/downloads?product=DSPBridgeServer&format=All&os=Linux_x86_64) / [Linux aarch64](/builds/downloads?product=DSPBridgeServer&format=All&os=Linux_aarch64)  
+{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
 
-For the full list of DSPBridge Server downloads click [here](/builds/downloads?product=DSPBridgeServer&format=All&os=All).  
-  
-If you are unable to access these pages, you can also download directly from our [GitHub Releases Page](https://github.com/dsp56300/gearmulator/releases).  
-  
+{% include emulator-downloads.html plugin_notes=false %}
 
-For further information about how to configure and use DSPBridge, please refer to the [DSP Bridge documentation](/docs/dsp-bridge) as well as the further instructions found in the #emutils-support channel in our Discord.
+## Setting it up
+
+How to configure and use DSPBridge is in the [DSP Bridge documentation](/docs/dsp-bridge), and the #emutils-support channel on our [Discord](https://discord.com/invite/WJ9cxySnsM) has further instructions.

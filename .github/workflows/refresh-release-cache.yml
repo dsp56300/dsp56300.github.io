@@ -54,6 +54,11 @@ jobs:
 
           rm releases.json
 
+      - name: Write the newest version of each product
+        # The download buttons on the product pages link straight to the files of the
+        # newest release that carries that product, which builds/latest.json names.
+        run: python3 .github/scripts/write-latest.py
+
       - name: Commit if anything changed
         run: |
           set -euo pipefail

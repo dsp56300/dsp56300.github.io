@@ -3,19 +3,6 @@ title: "TUS Plugin Manager – install and update all our emulators"
 description: "Download the TUS Plugin Manager for Windows, macOS and Linux: one app that installs every The Usual Suspects emulator into your DAW's plugin folders and keeps them up to date."
 layout: default
 permalink: /downloads/plugin-manager
-downloads:
-  - label: Windows
-    icon: windows
-    file: win64
-  - label: macOS
-    icon: macos
-    file: MacOS
-  - label: Linux x64
-    icon: linux
-    file: Linux_x86_64
-  - label: Linux aarch64
-    icon: linux
-    file: Linux_aarch64
 ---
 
 # TUS Plugin Manager: install and update all our emulators
@@ -35,11 +22,7 @@ The **TUS Plugin Manager** is the easiest way to get our emulators. It downloads
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download the TUS Plugin Manager
 {: #download}
 
-<div class="download-buttons" id="plugin-manager-downloads">
-{%- for d in page.downloads %}
-  <a class="btn download-btn" data-file="{{ d.file }}" href="https://github.com/dsp56300/gearmulator/releases"><span class="inline-icon inline-icon-{{ d.icon }}" aria-hidden="true"></span>{{ d.label }}</a>
-{%- endfor %}
-</div>
+{% include os-downloads.html product="PluginManager" %}
 
 Linux `.deb` and `.rpm` packages are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>. Older versions can be found on our [GitHub Releases Page](https://github.com/dsp56300/gearmulator/releases).
 
@@ -125,7 +108,7 @@ How and where to get support is in our [Support Guide](/docs/support-guide), and
 <script>
 (function () {
   var pm = window.tusPluginManager;
-  var buttons = document.querySelectorAll('#plugin-manager-downloads [data-file]');
+  var buttons = document.querySelectorAll('.os-download-buttons[data-product="PluginManager"] [data-os]');
   var notice = document.getElementById('download-started');
   var detail = document.getElementById('download-started-detail');
   var guides = document.querySelector('.os-guides');
@@ -182,14 +165,13 @@ How and where to get support is in our [Support Guide](/docs/support-guide), and
     if (!linked) showGuide(file, false);
   });
 
-  // The download links stay on the releases page until the newest version is known
+  // The download goes ahead in the background; meanwhile, show what to do with it.
+  // os-downloads.html points the buttons at the files.
+  Array.prototype.forEach.call(buttons, function (button) {
+    button.addEventListener('click', function () { announce(button.getAttribute('data-os'), button.href); });
+  });
+
   pm.latest().then(function (version) {
-    Array.prototype.forEach.call(buttons, function (button) {
-      var file = button.getAttribute('data-file');
-      button.href = pm.url(version, file);
-      // The download goes ahead in the background; meanwhile, show what to do with it
-      button.addEventListener('click', function () { announce(file, button.href); });
-    });
     Array.prototype.forEach.call(document.querySelectorAll('[data-release-page]'), function (link) {
       link.href = 'https://github.com/dsp56300/gearmulator/releases/tag/' + version;
     });

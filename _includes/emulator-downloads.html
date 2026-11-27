@@ -1,0 +1,138 @@
+{%- comment -%}
+Direct downloads for a product page, under the Plugin Manager banner. Plugins, with a file per
+format and system, get a folded "Download … by hand" section with a tab per system; products
+with a single file per system get one unfolded row of system buttons (os-downloads.html).
+The page lists its products in front matter:
+
+  software_name: Osirus
+  products:
+    - id: Osirus             # release product name, as in TheUsualSuspects-<id>-VST3-<version>-win64.zip
+    - id: OsirusFX
+      label: OsirusFX (effect version)   # optional, shown above the product's buttons
+      hardware: Access Virus A/B/C       # optional, shown after the label
+    - id: OsirusTestConsole
+      label: Performance test
+      tool: true             # one archive per system, without a plugin format
+    - id: 88emuPlayer
+      formats: [Standalone]  # instead of every plugin format
+
+Options: plugin_notes=false leaves out the notes about installing plugins by hand.
+
+Without JavaScript every button opens the downloads page filtered to its product, format and
+system. With it, the buttons link straight to the file of the newest release that carries the
+product (builds/latest.json), and the tabs show only the visitor's system.
+{%- endcomment -%}
+{%- assign systems = "win64:Windows:windows,MacOS:macOS:macos,Linux_x86_64:Linux x64:linux,Linux_aarch64:Linux aarch64:linux" | split: "," -%}
+{%- assign plugin_formats = "VST3,AU,CLAP,VST2,LV2,Standalone" | split: "," -%}
+{%- assign tabbed = false -%}
+{%- for product in page.products %}{% unless product.tool %}{% assign format_count = product.formats.size | default: 6 %}{% if format_count > 1 %}{% assign tabbed = true %}{% endif %}{% endunless %}{% endfor -%}
+{%- if tabbed %}
+<details class="os-guide manual-download" id="manual-download">
+<summary><h3><span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download {{ page.software_name }} by hand</h3></summary>
+<div class="os-tabs" role="tablist" aria-label="System" hidden>
+{%- for system in systems %}{% assign s = system | split: ":" %}
+  <button type="button" role="tab" data-os="{{ s[0] }}" aria-selected="false"><span class="inline-icon inline-icon-{{ s[2] }}" aria-hidden="true"></span>{{ s[1] }}</button>
+{%- endfor %}
+</div>
+
+{%- for system in systems %}{% assign s = system | split: ":" %}
+<div class="os-downloads" data-os="{{ s[0] }}" role="tabpanel">
+  <h4 class="os-downloads-title"><span class="inline-icon inline-icon-{{ s[2] }}" aria-hidden="true"></span>{{ s[1] }}</h4>
+  {%- for product in page.products %}
+  <div class="product-downloads">
+    <p class="download-product"><strong>{{ product.label | default: product.id }}</strong>{% if product.hardware %} ({{ product.hardware }}){% endif %}</p>
+    <div class="download-buttons">
+    {%- if product.tool %}
+      <a class="btn download-btn" data-product="{{ product.id }}" data-os="{{ s[0] }}" href="/builds/downloads?product={{ product.id | url_encode }}&amp;format=All&amp;os={{ s[0] }}"><span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download</a>
+    {%- else %}
+      {%- assign formats = product.formats | default: plugin_formats %}
+      {%- for format in formats %}
+      {%- if format == "AU" and s[0] != "MacOS" %}{% continue %}{% endif %}
+      <a class="btn download-btn" data-product="{{ product.id }}" data-format="{{ format }}" data-os="{{ s[0] }}" href="/builds/downloads?product={{ product.id | url_encode }}&amp;format={{ format }}&amp;os={{ s[0] }}"><span class="inline-icon inline-icon-download" aria-hidden="true"></span>{{ format }}</a>
+      {%- endfor %}
+    {%- endif %}
+    </div>
+  </div>
+  {%- endfor %}
+  {%- unless include.plugin_notes == false %}
+  {%- if s[0] == "MacOS" %}
+  <p class="os-downloads-note"><strong>macOS:</strong> our plugins are not signed, so macOS refuses to load them until you double-click the <code>macsetup_….command</code> file that comes with the plugin. Do this again after every update. The Plugin Manager does it for you.</p>
+  {%- elsif s[2] == "linux" %}
+  <p class="os-downloads-note"><strong>Linux:</strong> <code>.deb</code> and <code>.rpm</code> packages are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>, and our <a href="/docs/installation-guide#linux-install-and-update-with-our-package-repositories">package repositories</a> keep the plugins updated with the rest of your system.</p>
+  {%- endif %}
+  {%- endunless %}
+</div>
+{%- endfor %}
+{%- else %}
+{%- comment %} One file per system: no tabs needed, and nothing worth folding away {% endcomment %}
+<div class="manual-download manual-download-plain" id="manual-download">
+<p class="manual-download-lead">Or download {{ page.software_name }} directly:</p>
+{%- for product in page.products %}
+{%- if page.products.size > 1 %}
+<p class="download-product"><strong>{{ product.label | default: product.id }}</strong>{% if product.hardware %} ({{ product.hardware }}){% endif %}</p>
+{%- endif %}
+{% include os-downloads.html product=product.id format=product.formats.first %}
+{%- endfor %}
+{%- endif %}
+
+<p class="os-downloads-more">
+{%- unless include.plugin_notes == false %}Where each plugin format goes is in the Installation Guide, under <a href="/docs/installation-guide#installing-by-hand">Installing by hand</a>. {% endunless -%}
+Older versions:
+{%- for product in page.products %} <a href="/builds/downloads?product={{ product.id | url_encode }}&amp;format=All&amp;os=All">{{ product.label | default: product.id }}</a>,{% endfor %}
+or our <a href="https://github.com/dsp56300/gearmulator/releases">GitHub Releases Page</a>.</p>
+{%- if tabbed %}
+</details>
+{%- else %}
+</div>
+{%- endif %}
+{%- unless tus_release_script %}{% assign tus_release_script = true %}{% include plugin-manager-release.html %}{% endunless %}
+<script>
+(function () {
+  var pm = window.tusPluginManager;
+  var section = document.getElementById('manual-download');
+  var tabs = section.querySelector('.os-tabs');
+  var panels = section.querySelectorAll('.os-downloads');
+  var buttons = section.querySelectorAll('.os-downloads [data-product]');
+
+  function select(os) {
+    Array.prototype.forEach.call(tabs.querySelectorAll('[role=tab]'), function (tab) {
+      tab.setAttribute('aria-selected', String(tab.getAttribute('data-os') === os));
+    });
+    Array.prototype.forEach.call(panels, function (panel) {
+      panel.hidden = panel.getAttribute('data-os') !== os;
+    });
+  }
+
+  // With tabs, each panel's own heading would only repeat the selected tab
+  if (tabs) {
+    section.classList.add('has-tabs');
+    tabs.hidden = false;
+    tabs.addEventListener('click', function (e) {
+      var tab = e.target.closest('[role=tab]');
+      if (tab) select(tab.getAttribute('data-os'));
+    });
+    select('win64');
+    pm.detect().then(function (os) { if (os) select(os); });
+  }
+
+  // A link to #manual-download opens the section (when it is a folded one)
+  function openIfLinked() { if (location.hash === '#manual-download' && 'open' in section) section.open = true; }
+  openIfLinked();
+  window.addEventListener('hashchange', openIfLinked);
+
+  // Straight to the files of the newest release that carries each product
+  // (rows of systems, without tabs, are handled by os-downloads.html)
+  Array.prototype.forEach.call(buttons, function (button) {
+    var product = button.getAttribute('data-product');
+    pm.versionOf(product).then(function (version) {
+      button.href = pm.assetUrl(version, product, button.getAttribute('data-format'), button.getAttribute('data-os'));
+    }).catch(function () { /* keep the link to the downloads page */ });
+  });
+  {%- assign first_product = page.products | first %}
+  pm.versionOf('{{ first_product.id }}').then(function (version) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-release-page]'), function (link) {
+      link.href = 'https://github.com/dsp56300/gearmulator/releases/tag/' + version;
+    });
+  }).catch(function () {});
+})();
+</script>
