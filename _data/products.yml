@@ -12,7 +12,7 @@ alpha_url: https://discord.gg/WJ9cxySnsM
 
 categories:
   - Virtual Analog
-  - Rompler
+  - Romplers
   - Effects
 
 products:
@@ -60,7 +60,7 @@ products:
 
   - name: 88EmuPlayer
     hardware: Roland Sound Canvas, MT-32 and related
-    category: Rompler
+    category: Romplers
     status: released
     url: /downloads/88emuplayer
     image: /images/products/88emuplayer.jpg
@@ -82,7 +82,7 @@ products:
 
   - name: Jade
     hardware: Roland JD-990
-    category: Rompler
+    category: Romplers
     status: alpha
     image: /images/products/jade.jpg
     hover_image: /images/products/jade-editor.jpg

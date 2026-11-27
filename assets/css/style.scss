@@ -210,6 +210,208 @@ blockquote .inline-icon {
   color: #fff;
 }
 
+/* Plugin Manager page: first-run steps per system */
+.download-started {
+  margin: 0 0 1.5em;
+  padding: 0.8em 1.1em;
+  background: #1f2a14;
+  border: 1px solid #6d9a2c;
+  border-radius: 6px;
+}
+
+.download-started[hidden] {
+  display: none;
+}
+
+.download-started p {
+  margin: 0;
+}
+
+.os-guide {
+  margin: 0 0 0.8em;
+  padding: 0 1.3em;
+  background: #1c1c1c;
+  border: 1px solid #2c2c2c;
+  border-radius: 6px;
+}
+
+.os-guide[open] {
+  padding-bottom: 0.4em;
+  border-color: #6d9a2c;
+  border-left-width: 4px;
+}
+
+.os-guide summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: 0.8em 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.os-guide summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Chevron on the right, pointing down once the panel is open */
+.os-guide summary::after {
+  content: "";
+  flex: none;
+  width: 0.5em;
+  height: 0.5em;
+  margin-right: 0.3em;
+  border-right: 2px solid #b5e853;
+  border-bottom: 2px solid #b5e853;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+
+.os-guide[open] summary::after {
+  transform: rotate(45deg);
+}
+
+#main_content .os-guide summary h3 {
+  margin: 0;
+}
+
+.os-guide summary:hover h3 {
+  color: #fff;
+}
+
+.os-guide-yours h3::after {
+  content: "your system";
+  margin-left: 0.8em;
+  padding: 0.15em 0.6em;
+  font-size: 0.6em;
+  vertical-align: middle;
+  color: #151515;
+  background: #b5e853;
+  border-radius: 999px;
+}
+
+/* macOS first-start screenshots: a row of steps joined by arrows, stacked on phones */
+.mac-steps {
+  display: grid;
+  grid-template-columns: 1fr 2rem 2.3fr 2rem 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 0.3em 0.4em;
+  margin: 1.5em 0;
+}
+
+/* Each step spans both rows, so the screenshots share a row and the captions line up under them */
+.mac-step {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  margin: 0;
+  text-align: center;
+}
+
+.mac-step figcaption {
+  align-self: start;
+}
+
+.mac-arrow {
+  grid-row: 1;
+}
+
+/* Pinned to their columns: the arrows are pinned to the first row, and would otherwise be placed first */
+.mac-steps > :nth-child(1) { grid-column: 1; }
+.mac-steps > :nth-child(2) { grid-column: 2; }
+.mac-steps > :nth-child(3) { grid-column: 3; }
+.mac-steps > :nth-child(4) { grid-column: 4; }
+.mac-steps > :nth-child(5) { grid-column: 5; }
+
+.mac-shot {
+  position: relative;
+  display: block;
+  align-self: center; /* as tall as the screenshot, which the highlight is placed against */
+  text-shadow: none;
+}
+
+.mac-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Rings the button to click. The box is the button itself, measured in % of the
+   screenshot so it scales with it; the outline sits a fixed 2px outside its edge. */
+.mac-highlight {
+  position: absolute;
+  outline: 2px solid #b5e853;
+  outline-offset: 2px;
+  pointer-events: none;
+}
+
+.mac-highlight-pill {
+  border-radius: 999px;
+}
+
+/* System Settings' button corners: about 10px on a 214x48px button */
+.mac-highlight-settings {
+  border-radius: 4.7% / 21%;
+}
+
+.mac-step figcaption {
+  margin-top: 0.3em;
+  font-size: 0.85em;
+  color: #ccc;
+}
+
+.mac-step-num {
+  display: inline-block;
+  min-width: 1.5em;
+  margin-right: 0.45em;
+  padding: 0.05em 0;
+  border-radius: 999px;
+  background: #b5e853;
+  color: #151515;
+  font-weight: bold;
+}
+
+.mac-arrow svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  fill: none;
+  stroke: #b5e853;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 700px) {
+  .mac-steps {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    justify-items: center;
+  }
+
+  .mac-step {
+    grid-row: auto;
+    grid-template-rows: none;
+  }
+
+  .mac-arrow,
+  .mac-steps > :nth-child(n) {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .mac-step-dialog {
+    max-width: 260px;
+  }
+
+  .mac-arrow {
+    width: 1.8rem;
+    transform: rotate(90deg);
+  }
+}
+
 .ui-screenshot {
   max-width: 800px;
   width: 100%;
@@ -227,6 +429,78 @@ blockquote .inline-icon {
   font-size: 1.1em;
   color: #ccc;
   margin: 0 0 1.2em;
+}
+
+.plugin-manager-callout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em 1.5em;
+  margin: 0 0 1.6em;
+  padding: 1.1em 1.3em;
+  background: #1c1c1c;
+  border: 1px solid #6d9a2c;
+  border-left-width: 4px;
+  border-radius: 6px;
+}
+
+.plugin-manager-callout-text {
+  flex: 1 1 360px;
+}
+
+#main_content .plugin-manager-callout h2 {
+  margin: 0 0 0.3em;
+  font-size: 20px;
+}
+
+.plugin-manager-callout p {
+  margin: 0;
+  color: #ccc;
+}
+
+.plugin-manager-callout-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.6em;
+}
+
+.plugin-manager-callout .download-btn {
+  justify-content: center;
+  margin: 0;
+  padding: 0.6em 1.4em;
+  font-size: 15px;
+}
+
+#main_content .plugin-manager-callout-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 0.8em;
+  color: #777;
+}
+
+/* Shown once there is a direct download, which makes the other platforms worth pointing to */
+#main_content .plugin-manager-callout-links[hidden] {
+  display: none;
+}
+
+.plugin-manager-callout-links a {
+  color: #999;
+  text-shadow: none;
+  text-decoration: none;
+}
+
+.plugin-manager-callout-links a:hover {
+  color: #b5e853;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .plugin-manager-callout-actions {
+    flex: 1 1 100%;
+  }
 }
 
 .products-filter {

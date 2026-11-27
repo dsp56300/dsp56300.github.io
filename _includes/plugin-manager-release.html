@@ -1,0 +1,52 @@
+<script>
+// Shared by the home page banner and /downloads/plugin-manager: which Plugin Manager
+// build suits this visitor, and where the newest one is.
+window.tusPluginManager = window.tusPluginManager || (function () {
+  var platforms = {
+    win64: { label: 'Windows', guide: 'windows' },
+    MacOS: { label: 'macOS', guide: 'macos' },
+    Linux_x86_64: { label: 'Linux', guide: 'linux' },
+    Linux_aarch64: { label: 'Linux (ARM)', guide: 'linux' }
+  };
+
+  // Resolves to a key of platforms, or null for phones, tablets, Chromebooks and
+  // anything unrecognised, which have no build to offer.
+  function detect() {
+    var ua = navigator.userAgent;
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+    // iPadOS reports itself as a Mac, but only touch devices have touch points
+    if (/Android|iPhone|iPad|iPod|CrOS/i.test(ua) || (/Mac/i.test(platform) && navigator.maxTouchPoints > 1)) return Promise.resolve(null);
+    if (/Win/i.test(platform) || /Windows/.test(ua)) return Promise.resolve('win64');
+    if (/Mac/i.test(platform) || /Mac OS X/.test(ua)) return Promise.resolve('MacOS');
+    if (!/Linux|X11/i.test(platform + ' ' + ua)) return Promise.resolve(null);
+    if (/aarch64|arm/i.test(platform + ' ' + ua)) return Promise.resolve('Linux_aarch64');
+    // Chromium hides the CPU from the user agent, but can be asked for it
+    if (!navigator.userAgentData || !navigator.userAgentData.getHighEntropyValues) return Promise.resolve('Linux_x86_64');
+    return navigator.userAgentData.getHighEntropyValues(['architecture']).then(function (v) {
+      return v.architecture === 'arm' ? 'Linux_aarch64' : 'Linux_x86_64';
+    }, function () { return 'Linux_x86_64'; });
+  }
+
+  // versions.json is kept current by the refresh-release-cache workflow, newest first
+  var latestVersion = null;
+  function latest() {
+    if (!latestVersion) {
+      latestVersion = fetch('{{ "/builds/versions.json" | relative_url }}').then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      }).then(function (versions) {
+        if (!versions[0]) throw new Error('no release');
+        return versions[0];
+      });
+    }
+    return latestVersion;
+  }
+
+  function url(version, file) {
+    return 'https://github.com/dsp56300/gearmulator/releases/download/' + version +
+      '/TheUsualSuspects-PluginManager-' + version + '-' + file + '.zip';
+  }
+
+  return { platforms: platforms, detect: detect, latest: latest, url: url };
+})();
+</script>
