@@ -97,6 +97,11 @@ Emulators with an update are listed first, under **Updates available**, and **Up
 
 Every option, and which folder each plugin format goes into, is described in the [Installation Guide](/docs/installation-guide#the-plugin-manager).
 
+### Installing on a computer without a network
+{: #offline-install}
+
+The **Offline** page prepares a folder with the newest builds of the emulators and formats you tick, for this computer or for another system, together with the Plugin Manager for that system. Copy the folder to the computer without a network, start the Plugin Manager in it, and it installs from there. A folder of archives you downloaded from our release pages works as well: choose it as the folder to install from. In **Preferences** you can also keep every download in a folder, which then works as an offline install too.
+
 ## Asking for help
 
 The Plugin Manager writes a `log.txt` into **Documents/The Usual Suspects/PluginManager/config** (on Linux **~/.local/share/The Usual Suspects/PluginManager/config**). Please attach it and `installed.json` from the same folder when you ask for help: together they show what the Plugin Manager did, which a description of the problem cannot.

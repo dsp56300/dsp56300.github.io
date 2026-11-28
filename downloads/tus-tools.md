@@ -25,6 +25,8 @@ Please read these instructions carefully to save our Discord Server from being o
 
 {% include emulator-downloads.html plugin_notes=false %}
 
+> **Update DSPBridge Server together with the plugins.** The server and the plugins have to speak the same version of the bridge protocol, and it changed in 2.2.28: a server of 2.2.27 or older does not work with the 2.2.28 plugins, and the 2.2.28 server does not work with plugins of 2.2.27 or older.
+
 ## Setting it up
 
 How to configure and use DSPBridge is in the [DSP Bridge documentation](/docs/dsp-bridge), and the #emutils-support channel on our [Discord](https://discord.com/invite/WJ9cxySnsM) has further instructions.

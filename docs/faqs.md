@@ -88,7 +88,7 @@ A: The goal of this project is to preserve various digital musical instruments a
 
 **Q: What platforms are supported?**
 
-A: Plugins are available for Windows, MacOS and Linux. The supported plugins formats are VST2, VST3, AU, CLAP, and LV2. Supported CPUs are x86_64 and ARM64/aarch64 (including Apple Silicon "M" series processors).
+A: Plugins are available for Windows, MacOS and Linux. The supported plugins formats are VST2, VST3, AU, CLAP, and LV2. Supported CPUs are x86_64 and ARM64/aarch64 (including Apple Silicon "M" series processors). Every emulator also comes as a standalone program; on Linux it plays through ALSA or, since 2.2.28, JACK, and with pipewire-jack straight into PipeWire.
 
 32 bit plugins are not available and will not be supported in the future.
 

@@ -126,7 +126,7 @@ For the server to work, it needs plugins. Plugins need to be copied to the _`plu
 
 You might notice that the prebuilt plugins are smaller than our Juce based plugins. That is because all parts not needed in a command line / server environment have been stripped. The sound engine is 100% identical of course.
 
-The server supports multiple plugin versions as long as the DSP bridge protocol version is supported. If you want to support multiple plugin versions on a single server, rename the plugin files (for example by appending the version number) or create subfolders to your liking.
+The server supports multiple plugin versions as long as the DSP bridge protocol version is supported. The protocol changes from time to time, most recently in 2.2.28: a server of 2.2.27 or older does not work with plugins of 2.2.28 or newer, and the other way round, so update the server whenever you update the plugins. If you want to support multiple plugin versions on a single server, rename the plugin files (for example by appending the version number) or create subfolders to your liking.
 
 Copy all plugins that you want to support to the __`pluginsPath`__ folder. A server restart is not needed, you can add new plugins while the server is running.
 
@@ -206,7 +206,7 @@ Any latency that is higher than 0 solves this problem. Because if a block of lat
     
     - Ensure that you have the plugin installed on the server that you use in your DAW. Note that the plugin version on server and client must match
     
-    - Check that your server is compatible with your plugin. If you recently updated your plugin, update the server too  
+    - Check that your server is compatible with your plugin. If you recently updated your plugin, update the server too. Since 2.2.28, a server of 2.2.27 or older no longer works with the plugins, and the other way round  
         
 
 - **How many instances of a plugin can be run per server?**  

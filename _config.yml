@@ -7,6 +7,19 @@ repository: dsp56300/gearmulator
 show_downloads: false
 
 remote_theme: pages-themes/hacker@v0.2.0
+# Instructions for coding agents, not pages. Jekyll's own defaults are repeated,
+# since a custom list may replace them.
+exclude:
+- CLAUDE.md
+- AGENTS.md
+- Gemfile
+- Gemfile.lock
+- node_modules
+- vendor/bundle/
+- vendor/cache/
+- vendor/gems/
+- vendor/ruby/
+
 plugins:
 - jekyll-remote-theme
 - jekyll-sitemap

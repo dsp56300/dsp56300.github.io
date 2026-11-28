@@ -65,6 +65,8 @@ The Patch Manager can import presets from a wide range of file formats:
 
 Patches are provided by various **Data Sources**. Where applicable, ROM/factory presets are automatically added (not for Waldorf or Nord synths due to the way they work in the hardware). Additional patches from disk can be added via right-click on the **Data Sources** node — select a file or even a whole folder to add it to the database. Folders are scanned recursively, so you can point it at your entire preset collection.
 
+A folder named `patches` in the emulator's folder in **Documents/The Usual Suspects**, for example `Documents/The Usual Suspects/Osirus/patches` (on Linux `~/.local/share/The Usual Suspects/Osirus/patches`), is added as a data source by itself (since 2.2.28). Patches that come with a release show up there without being added by hand, and so does anything you put into that folder.
+
 It is highly recommended to keep your patches and banks located on disk **separately from your plugin and config folder locations** to avoid operating system permissions issues and to prevent slowness of startup performance.
 
 ### An important note about memory (RAM) usage

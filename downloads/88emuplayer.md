@@ -43,7 +43,7 @@ Since it's derived from silicon analysis and it run the original firmware, it's 
 
 {% include emulator-downloads.html plugin_notes=false %}
 
-On Linux, `.deb` and `.rpm` packages are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>.
+On Linux, `.deb` and `.rpm` packages are on the <a data-release-page href="https://github.com/dsp56300/gearmulator/releases">release page</a>. For DOSBox Staging and other emulators that load CLAP plugins, there is also [88emuClapHeadless](#clap-headless).
 
 Please read the provided [README](https://github.com/dsp56300/gearmulator/blob/main/doc/88emu_readme.md) and these instructions carefully.
 
@@ -82,6 +82,15 @@ You can then configure your MIDI inputs and audio outputs in Settings, open/drag
 You can use 88EmuPlayer for playing older games that use MT-32/CM-32L, CM-64, General MIDI or GS music.
 
 To achieve this you will need to route the MIDI output of your game or emulator (such as DOSBox, ScummVM or Neko Project) into 88EmuPlayer. If you are in a MacOS or Linux system, an option is available to create a "Virtual MIDI port", so that 88EmuPlayer can already show up as available option in the MIDI configuration of your emulator. If you are in a Windows based system, though, you will need to use a 3rd party software for that, such as [LoopBe1](https://www.nerds.de/en/loopbe1.html) or [loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html).
+
+### 88emuClapHeadless: inside DOSBox Staging and other emulators
+{: #clap-headless}
+
+Emulators that can load a CLAP plugin as their MIDI synth, such as DOSBox Staging, can play through 88emu directly, with no virtual MIDI port and no second program running. **88emuClapHeadless** is 88emu as a CLAP instrument without a window: one plugin per device, so you choose the device by picking its plugin in the emulator. It is not meant for a DAW, it has no settings and saves nothing.
+
+{% include os-downloads.html product="88emuPlayer" format="CLAPHeadless" %}
+
+Put the `.clap` file where your emulator looks for CLAP plugins. It finds the ROMs in the folders that the `EMU88_ROM_PATH` environment variable lists (separated by `;` on Windows and `:` on macOS and Linux), and in the folder that DOSBox Staging's `soundcanvas_rom_dir` setting names. A device whose ROMs it cannot find is still listed, but does not start.
 
 ### Part Editor
 
