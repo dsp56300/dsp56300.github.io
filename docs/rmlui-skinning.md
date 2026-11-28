@@ -208,7 +208,6 @@ The size of the plugin window comes from the skin. The `<body>` element needs an
 This skin opens at 1259 x 512 pixels. The window keeps the aspect ratio of the body: resizing it, or picking a
 GUI scale from the context menu, scales the whole skin up or down.
 
-{% comment %} Hidden until 2.2.26 is released — remove these tags to restore:
 ### Changing the Size at Runtime
 
 A skin may change the size of its body while it is running, for example to fold away an editing panel and
@@ -327,7 +326,6 @@ body
 
 Note the `display: block`: RmlUi has no default style sheet, a `div` is an inline element unless your RCSS says
 otherwise, and an inline element ignores `width` and `height`.
-{% endcomment %}
 
 ## Data Binding
 
