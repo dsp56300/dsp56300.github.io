@@ -1,0 +1,135 @@
+{%- comment -%}
+Simplified schematic of the SE-70 analog distortion, redrawn from the component list in ol3sdistortion.h
+(OL-3S source). Generated: edit .github/scripts/ol3s-analog-circuit.py and run it, not this file.
+{%- endcomment -%}
+<figure class="analog-circuit">
+<div class="analog-circuit-scroll">
+<svg viewBox="0 0 960 380" role="img" aria-labelledby="circuit-title circuit-desc">
+<title id="circuit-title">The analog distortion of the SE-70, simplified</title>
+<desc id="circuit-desc">The CSP sends the signal out through a DAC and a 5 kHz low-pass filter into an M5222 VCA, whose gain a second DAC channel sets through a control amplifier. Two op-amp stages follow: the first clips with a pair of 1SS302 diodes in its feedback, the second with a back-to-back pair of RD4.7 zener diodes. JFET switches Q22, Q23 and Q24 change the gain and bring the diodes in or out. The result goes back to the CSP through an ADC.</desc>
+<rect x="20" y="190" width="70" height="160" rx="4" fill="#1c1c1c" stroke="#ccc" stroke-width="1.5"/>
+<text x="55.0" y="274.0" text-anchor="middle" fill="#aaa" font-size="12">DAC</text>
+<text x="84" y="225" text-anchor="end" fill="#aaa" font-size="10">ch 1</text>
+<text x="84" y="316" text-anchor="end" fill="#aaa" font-size="10">ch 2</text>
+<polyline points="90,230 120,230" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="120" y="212" width="80" height="36" rx="4" fill="#1c1c1c" stroke="#ccc" stroke-width="1.5"/>
+<text x="160.0" y="234.0" text-anchor="middle" fill="#aaa" font-size="12">LPF 5 kHz</text>
+<polyline points="200,230 240,230" fill="none" stroke="#777" stroke-width="1.5"/>
+<polygon points="240,200 240,260 300,245 300,215" fill="#1c1c1c" stroke="#b5e853" stroke-width="1.5"/>
+<text x="270" y="190" text-anchor="middle" fill="#b5e853" font-size="12">M5222 VCA</text>
+<polyline points="90,320 120,320" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="120" y="298" width="80" height="44" rx="4" fill="#1c1c1c" stroke="#ccc" stroke-width="1.5"/>
+<text x="160.0" y="317.0" text-anchor="middle" fill="#aaa" font-size="12">gain</text>
+<text x="160.0" y="331.0" text-anchor="middle" fill="#aaa" font-size="12">control</text>
+<polyline points="200,320 270,320 270,252" fill="none" stroke="#777" stroke-width="1.5"/>
+<polygon points="420,180 420,250 490,215" fill="#1c1c1c" stroke="#ccc" stroke-width="1.5"/>
+<text x="429" y="204" text-anchor="middle" fill="#ccc" font-size="14">−</text>
+<text x="429" y="234" text-anchor="middle" fill="#ccc" font-size="14">+</text>
+<text x="446" y="219" text-anchor="start" fill="#aaa" font-size="10">IC20a</text>
+<polyline points="300,230 420,230" fill="none" stroke="#777" stroke-width="1.5"/>
+<polyline points="395,200 420,200" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="395" cy="200" r="3" fill="#777"/>
+<polyline points="395,200 395,255" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="389" y="255" width="12" height="32" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<text x="407" y="275" text-anchor="start" fill="#aaa" font-size="12">R82 1k</text>
+<polyline points="395,287 395,302" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="385" y="302" width="20" height="8" fill="#151515" stroke="none"/>
+<line x1="385" x2="405" y1="302" y2="302" stroke="#ccc" stroke-width="2"/>
+<line x1="385" x2="405" y1="310" y2="310" stroke="#ccc" stroke-width="2"/>
+<text x="410" y="310" text-anchor="start" fill="#aaa" font-size="12">C118 10µ</text>
+<polyline points="395,310 395,330" fill="none" stroke="#777" stroke-width="1.5"/>
+<line x1="383" x2="407" y1="330" y2="330" stroke="#777" stroke-width="1.5"/>
+<line x1="387" x2="403" y1="334" y2="334" stroke="#777" stroke-width="1.5"/>
+<line x1="391" x2="399" y1="338" y2="338" stroke="#777" stroke-width="1.5"/>
+<polyline points="490,215 520,215" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="520" cy="215" r="3" fill="#777"/>
+<polyline points="395,200 395,60 520,60 520,215" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="441" y="54" width="32" height="12" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<text x="457" y="49" text-anchor="middle" fill="#aaa" font-size="12">R81 220k</text>
+<polyline points="395,105 520,105" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="395" cy="105" r="3" fill="#777"/>
+<circle cx="520" cy="105" r="3" fill="#777"/>
+<rect x="411" y="99" width="94" height="12" fill="#151515"/>
+<polyline points="395,105 415,105" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="415" cy="105" r="2.5" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<circle cx="435" cy="105" r="2.5" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<line x1="417" y1="104" x2="434" y2="95" stroke="#ccc" stroke-width="1.5"/>
+<text x="425" y="91" text-anchor="middle" fill="#aaa" font-size="12">Q23</text>
+<polyline points="435,105 464,105" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="464" y="99" width="32" height="12" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<text x="480" y="94" text-anchor="middle" fill="#aaa" font-size="12">R77 22k</text>
+<polyline points="496,105 520,105" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="395" cy="150" r="3" fill="#777"/>
+<circle cx="520" cy="150" r="3" fill="#777"/>
+<polyline points="395,150 410,150" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="410" cy="150" r="2.5" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<circle cx="430" cy="150" r="2.5" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<line x1="412" y1="149" x2="429" y2="140" stroke="#ccc" stroke-width="1.5"/>
+<text x="420" y="136" text-anchor="middle" fill="#aaa" font-size="12">Q24</text>
+<polyline points="430,150 455,150" fill="none" stroke="#777" stroke-width="1.5"/>
+<polyline points="455,140 455,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<polyline points="505,140 505,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<polyline points="455,140 505,140" fill="none" stroke="#777" stroke-width="1.5"/>
+<polyline points="455,160 505,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<polygon points="474,133 474,147 486,140" fill="#b5e853" stroke="#b5e853" stroke-width="1"/>
+<line x1="486" x2="486" y1="133" y2="147" stroke="#b5e853" stroke-width="2"/>
+<polygon points="486,153 486,167 474,160" fill="#b5e853" stroke="#b5e853" stroke-width="1"/>
+<line x1="474" x2="474" y1="153" y2="167" stroke="#b5e853" stroke-width="2"/>
+<polyline points="505,150 520,150" fill="none" stroke="#777" stroke-width="1.5"/>
+<text x="480" y="180" text-anchor="middle" fill="#b5e853" font-size="11">1SS302 ×2</text>
+<polyline points="520,215 552,215" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="552" y="205" width="8" height="20" fill="#151515" stroke="none"/>
+<line x1="552" x2="552" y1="205" y2="225" stroke="#ccc" stroke-width="2"/>
+<line x1="560" x2="560" y1="205" y2="225" stroke="#ccc" stroke-width="2"/>
+<text x="556" y="200" text-anchor="middle" fill="#aaa" font-size="12">C64 330n</text>
+<polyline points="560,215 594,215" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="594" y="209" width="32" height="12" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<text x="610" y="236" text-anchor="middle" fill="#aaa" font-size="12">R78 22k</text>
+<polyline points="626,215 680,215" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="655" cy="215" r="3" fill="#777"/>
+<polygon points="680,195 680,265 750,230" fill="#1c1c1c" stroke="#ccc" stroke-width="1.5"/>
+<text x="689" y="219" text-anchor="middle" fill="#ccc" font-size="14">−</text>
+<text x="689" y="249" text-anchor="middle" fill="#ccc" font-size="14">+</text>
+<text x="706" y="234" text-anchor="start" fill="#aaa" font-size="10">IC20b</text>
+<polyline points="680,245 666,245 666,270" fill="none" stroke="#777" stroke-width="1.5"/>
+<line x1="654" x2="678" y1="270" y2="270" stroke="#777" stroke-width="1.5"/>
+<line x1="658" x2="674" y1="274" y2="274" stroke="#777" stroke-width="1.5"/>
+<line x1="662" x2="670" y1="278" y2="278" stroke="#777" stroke-width="1.5"/>
+<polyline points="750,230 780,230" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="780" cy="230" r="3" fill="#777"/>
+<polyline points="655,215 655,80 780,80 780,230" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="685" y="70" width="70" height="20" fill="#151515"/>
+<polygon points="697,73 697,87 709,80" fill="#b5e853" stroke="#b5e853" stroke-width="1"/>
+<polyline points="706,70 709,73 709,87 712,90" fill="none" stroke="#b5e853" stroke-width="2"/>
+<polyline points="709,80 725,80" fill="none" stroke="#777" stroke-width="1.5"/>
+<polygon points="737,73 737,87 725,80" fill="#b5e853" stroke="#b5e853" stroke-width="1"/>
+<polyline points="728,70 725,73 725,87 722,90" fill="none" stroke="#b5e853" stroke-width="2"/>
+<text x="717" y="64" text-anchor="middle" fill="#b5e853" font-size="11">RD4.7 ×2</text>
+<circle cx="655" cy="160" r="3" fill="#777"/>
+<circle cx="780" cy="160" r="3" fill="#777"/>
+<polyline points="655,160 669,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="669" y="154" width="32" height="12" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<text x="685" y="181" text-anchor="middle" fill="#aaa" font-size="12">R76 47k</text>
+<polyline points="701,160 734,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="734" y="154" width="32" height="12" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<text x="750" y="181" text-anchor="middle" fill="#aaa" font-size="12">R73 470k</text>
+<polyline points="766,160 780,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="720" cy="160" r="3" fill="#777"/>
+<circle cx="772" cy="160" r="3" fill="#777"/>
+<polyline points="720,160 720,128 736,128" fill="none" stroke="#777" stroke-width="1.5"/>
+<circle cx="736" cy="128" r="2.5" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<circle cx="756" cy="128" r="2.5" fill="#151515" stroke="#ccc" stroke-width="1.5"/>
+<line x1="738" y1="127" x2="755" y2="118" stroke="#ccc" stroke-width="1.5"/>
+<text x="746" y="114" text-anchor="middle" fill="#aaa" font-size="12">Q22</text>
+<polyline points="756,128 772,128 772,160" fill="none" stroke="#777" stroke-width="1.5"/>
+<polyline points="780,230 850,230" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="850" y="212" width="80" height="36" rx="4" fill="#1c1c1c" stroke="#ccc" stroke-width="1.5"/>
+<text x="890.0" y="234.0" text-anchor="middle" fill="#aaa" font-size="12">ADC</text>
+<text x="457" y="368" text-anchor="middle" fill="#aaa" font-size="12">stage 1: diode clipper</text>
+<text x="717" y="368" text-anchor="middle" fill="#aaa" font-size="12">stage 2: zener clipper</text>
+<text x="160" y="368" text-anchor="middle" fill="#aaa" font-size="12">from the CSP</text>
+<text x="890" y="280" text-anchor="middle" fill="#aaa" font-size="12">back to</text>
+<text x="890" y="295" text-anchor="middle" fill="#aaa" font-size="12">the CSP</text>
+</svg>
+</div>
+</figure>

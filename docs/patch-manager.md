@@ -23,7 +23,7 @@ permalink: /docs/patch-manager
 
 The **Patch Manager** is the central hub for organizing, browsing, and managing presets across all Gearmulator emulations. It replaces the earlier Preset Browser with a modern database-driven approach — instead of navigating banks and files on disk, you work with **categories**, **tags**, and **favourites** to find and organize your sounds.
 
-The Patch Manager is part of the plugin itself and can be accessed by clicking **Presets** (Osirus), **Patches** (Vavra), or **Browser** (OsTIrus, Xenia, NodalRed2x, JE-8086, OL-3S, Triplex) depending on which emulator you are using.
+The Patch Manager is part of the plugin itself and can be accessed by clicking **Presets** (Osirus), **Patches** (Vavra, Goldfinger), **Browse** (BlueGiant), or **Browser** (OsTIrus, Xenia, NodalRed2x, JE-8086, OL-3S, Triplex) depending on which emulator you are using.
 
 ![](/images/posts/patch-manager-introduction/image-11.png)
 
@@ -45,8 +45,11 @@ The Patch Manager can import presets from a wide range of file formats:
 - Virus TI "Total Integration" control presets
 - TC Electronic PowerCore presets
 
-**Vavra / Xenia (Waldorf):**
-- `.syx` / `.mid` — microQ / Microwave II/XT preset dumps
+**Vavra / Xenia / Goldfinger (Waldorf):**
+- `.syx` / `.mid` — microQ / Microwave II/XT / Q preset dumps; Goldfinger also loads microQ single dumps
+
+**BlueGiant (Novation Supernova II):**
+- `.syx` / `.mid` — program, performance and drum map dumps of the Supernova II, Supernova and Nova II, performance banks and complete backups included
 
 **NodalRed2x (Nord Lead):**
 - `.syx` / `.mid` — Nord Lead 1/2/2x preset and performance dumps

@@ -39,9 +39,12 @@ window.tusPluginManager = window.tusPluginManager || (function () {
   var manifest = null;
   var newest = null;
   function versionOf(product) {
-    if (!manifest) manifest = getJson('{{ "/builds/latest.json" | relative_url }}').catch(function () { return {}; });
+    if (!manifest) manifest = getJson('{{ "/builds/latest.json" | relative_url }}').catch(function () { return null; });
     return manifest.then(function (versions) {
-      if (versions[product]) return versions[product];
+      if (versions && versions[product]) return versions[product];
+      // A product no release carries yet: its buttons keep their link to the downloads page
+      if (versions) throw new Error('no release of ' + product);
+      // Without latest.json, the newest release is the best guess
       if (!newest) {
         newest = getJson('{{ "/builds/versions.json" | relative_url }}').then(function (list) {
           if (!list[0]) throw new Error('no release');

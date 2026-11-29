@@ -1,0 +1,19 @@
+{%- comment -%}
+"How it works" for the emulators of units built around the Roland/Boss CSP chip:
+
+  {% include csp-chip.html product="OL-3S" units="The SE-70 has one." cpu="Hitachi H8/500" %}
+
+product: who emulates it, as the subject of a sentence ("OL-3S", "Triplex")
+units:   how many CSPs the emulated units have
+cpu:     the unit's CPU, which runs the original firmware
+{%- endcomment -%}
+<div class="csp-chip">
+  <figure class="csp-chip-photo">
+    <img src="/images/pages/csp/csp-chip-board.webp" width="600" height="531" loading="lazy" alt="A Toshiba TC6088AF chip with Boss markings, soldered on a circuit board">
+    <figcaption>Toshiba TC6088AF, the Roland/Boss CSP</figcaption>
+  </figure>
+  <div class="csp-chip-text">
+    <p>{{ include.product }} emulates the <strong>CSP</strong>, a custom DSP chip that Toshiba made for Roland and Boss in 1992 as the TC6088AF. {{ include.units }} It is one of the most powerful and precise of Roland's custom DSPs of the 90s: an effect program can be up to 1024 steps long, each step can do a 24 × 16 bit multiplication, and the chip has 512 words of 24-bit internal RAM, plus external DRAM for delay lines.</p>
+    <p>The plugin also emulates the {{ include.cpu }} CPU to run the original firmware. As on the unit, the firmware receives parameters from the front panel and through SysEx, and uploads effect programs to the CSP. A JIT recompiler then turns these programs into highly optimised x86 or ARM code that produces exactly the same result as the original unit. Thanks to our optimisation work, you'll be able to run the original algorithms without any compromise, while running at full native speed.</p>
+  </div>
+</div>

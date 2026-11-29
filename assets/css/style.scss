@@ -137,6 +137,225 @@ body {
   border-bottom: 1px solid #444;
 }
 
+/* A row of plugin icons, each with its name and the unit it emulates (Triplex) */
+#main_content .device-icons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5em;
+  margin: 1.5em 0;
+  padding: 0;
+  list-style: none;
+}
+
+#main_content .device-icons li {
+  margin: 0;
+  text-align: center;
+  list-style: none; /* the theme's ">>" bullet image */
+}
+
+.device-icons img {
+  display: block;
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  margin: 0 auto 0.6em;
+  border-radius: 22%;
+}
+
+.device-icons strong {
+  display: block;
+  color: #b5e853;
+}
+
+.device-icons span {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.85em;
+  line-height: 1.4;
+  color: #aaa;
+}
+
+@media (max-width: 500px) {
+  #main_content .device-icons {
+    gap: 0.8em;
+  }
+
+  .device-icons img {
+    max-width: 84px;
+  }
+
+  .device-icons strong {
+    font-size: 0.75em;
+    white-space: nowrap;
+  }
+
+  .device-icons span {
+    font-size: 0.75em;
+  }
+}
+
+/* OL-3S analog path: rows of a photo on the left and text or a chart on the right, stacked on phones */
+.analog-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1.5em 2.5em;
+  align-items: start;
+  margin: 1.5em 0;
+}
+
+/* The main board row: the text on the left, the photo on the right */
+.analog-row-flip {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+
+/* An annotated die shot on its own, centred and never cropped, its labels as large as the column allows */
+.chip-die {
+  max-width: 400px;
+  margin: 2em auto;
+}
+
+.chip-die img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #2c2c2c;
+  border-radius: 6px;
+}
+
+#main_content .chip-die figcaption {
+  margin-top: 0.4em;
+  font-size: 0.8em;
+  color: #888;
+  text-align: center;
+}
+
+/* The parts photo and the VCA chart: two equal columns, so both are the same 4:3 size */
+.analog-row-even {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.analog-photo,
+.analog-chart {
+  margin: 0;
+}
+
+.analog-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid #2c2c2c;
+  border-radius: 6px;
+}
+
+/* The parts are at the bottom of their photo, under the opened unit */
+.analog-photo-parts img {
+  object-position: center 80%;
+}
+
+#main_content .analog-photo figcaption,
+#main_content .analog-chart figcaption {
+  margin-top: 0.4em;
+  font-size: 0.8em;
+  color: #888;
+  text-align: center;
+}
+
+#main_content .analog-path-text p:first-child {
+  margin-top: 0;
+}
+
+#main_content .analog-path-text p:last-child {
+  margin-bottom: 0;
+}
+
+.analog-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: inherit;
+  /* framed like the photo beside it */
+  border: 1px solid #2c2c2c;
+  border-radius: 6px;
+}
+
+/* The chart scales with the page; on phones its labels would shrink below 8px */
+@media (max-width: 600px) {
+  .analog-chart svg text {
+    font-size: 20px;
+  }
+}
+
+/* The circuit, full width with room around it, scrolled sideways inside its own box on narrow screens */
+.analog-circuit {
+  margin: 2.5em 0;
+}
+
+.analog-circuit-scroll {
+  overflow-x: auto;
+  padding: 0.8em;
+  background: #1c1c1c;
+  border: 1px solid #2c2c2c;
+  border-radius: 6px;
+}
+
+.analog-circuit svg {
+  display: block;
+  width: 100%;
+  min-width: 720px;
+  height: auto;
+  font-family: inherit;
+}
+
+@media (max-width: 700px) {
+  .analog-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* "How it works" of the CSP based emulators: the chip photo beside the text, above it on phones */
+.csp-chip {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 1.5em 2.5em;
+  align-items: start;
+}
+
+.csp-chip-photo {
+  margin: 0.3em 0 0;
+}
+
+.csp-chip-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #2c2c2c;
+  border-radius: 6px;
+}
+
+#main_content .csp-chip-photo figcaption {
+  margin-top: 0.4em;
+  font-size: 0.8em;
+  color: #888;
+  text-align: center;
+}
+
+#main_content .csp-chip-text p:first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .csp-chip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .csp-chip-photo {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
 .banner-video {
   display: block;
   width: 100%;
@@ -246,6 +465,8 @@ blockquote .inline-icon {
 
 .os-guide[open] {
   padding-bottom: 0.4em;
+  /* The thicker left border takes its 3px from the padding, so nothing inside moves */
+  padding-left: calc(1.3em - 3px);
   border-color: #6d9a2c;
   border-left-width: 4px;
 }
@@ -370,6 +591,12 @@ blockquote .inline-icon {
 
 .manual-download .download-buttons {
   margin: 0.4em 0 0;
+}
+
+#main_content .manual-download-note {
+  margin: 0 0 0.8em;
+  font-size: 0.85em;
+  color: #aaa;
 }
 
 #main_content .os-downloads-note,

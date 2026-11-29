@@ -1,6 +1,6 @@
 {%- comment -%}
 Direct downloads for a product page, under the Plugin Manager banner. Plugins, with a file per
-format and system, get a folded "Download … by hand" section with a tab per system; products
+format and system, get a folded "Manual install" section with a tab per system; products
 with a single file per system get one unfolded row of system buttons (os-downloads.html).
 The page lists its products in front matter:
 
@@ -28,7 +28,8 @@ product (builds/latest.json), and the tabs show only the visitor's system.
 {%- for product in page.products %}{% unless product.tool %}{% assign format_count = product.formats.size | default: 6 %}{% if format_count > 1 %}{% assign tabbed = true %}{% endif %}{% endunless %}{% endfor -%}
 {%- if tabbed %}
 <details class="os-guide manual-download" id="manual-download">
-<summary><h3><span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download {{ page.software_name }} by hand</h3></summary>
+<summary><h3><span class="inline-icon inline-icon-download" aria-hidden="true"></span>Manual install</h3></summary>
+<p class="manual-download-note">Manual install is for expert users: you put each plugin format into the right folder yourself, and do it again for every update. The Plugin Manager above does both for you.</p>
 <div class="os-tabs" role="tablist" aria-label="System" hidden>
 {%- for system in systems %}{% assign s = system | split: ":" %}
   <button type="button" role="tab" data-os="{{ s[0] }}" aria-selected="false"><span class="inline-icon inline-icon-{{ s[2] }}" aria-hidden="true"></span>{{ s[1] }}</button>
