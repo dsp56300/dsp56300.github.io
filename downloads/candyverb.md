@@ -11,7 +11,7 @@ products:
 
 # CandyVerb: a Roland DEP-5 effects processor emulator
 
-CandyVerb is an accurate emulation plugin of the **Roland DEP-5 Digital Effects Processor**, a classic reverb/chorus rack unit from 1986. With its lush modulated reverbs on synths, over the top gated reverb on drums, wide and sweet chorus sounds on guitars, it shaped many 80s records and we hope you'll love its sound and easy to use controls. And what's there not to love about those candy-colored knobs?
+CandyVerb is an accurate emulation plugin of the **Roland DEP-5 Digital Effects Processor**, a classic reverb/chorus rack unit from 1986. With its lush modulated reverbs on synths, over the top gated reverb on drums, and wide and sweet chorus sounds on guitars, it shaped many 80s records and we hope you'll love its sound and easy to use controls. And what's there not to love about those candy-colored knobs?
 
 <img class="ui-screenshot" src="/images/products/candyverb.jpg" alt="CandyVerb user interface">
 
@@ -47,7 +47,7 @@ The [Installation Guide](/docs/installation-guide) explains where the plugin and
 <div class="analog-row analog-row-flip">
   <div class="analog-path-text">
     <p>CandyVerb emulates the DEP-5 down to the analog and digital level. It runs the original firmware running on the MCS-96 CPU and emulates the custom reverb (MB87126) and chorus (MB654119) DSP chips. The emulation for both chips was done by decapping and analyzing them through microscope pictures.</p>
-    <p>For preserve the original gritty and dark sound, the plugin also emulates the pre/de-emphasis stages, the successive approximation ADC and reconstruction filters, developed from SPICE simulation, audio measurement and lots of manual A/B audio comparisons.</p>
+    <p>To preserve the original gritty and dark sound, the plugin also emulates the pre/de-emphasis stages, the successive approximation ADC and reconstruction filters, developed from SPICE simulation, audio measurement and lots of manual A/B audio comparisons.</p>
   </div>
   <figure class="analog-photo">
     <a href="/images/pages/candyverb/dep-5-board.webp"><img src="/images/pages/candyverb/dep-5-board.webp" width="1400" height="1156" loading="lazy" alt="The main board of a Roland DEP-5, with the PCM54 converter, the MB654119 chorus chip and the two firmware EPROMs"></a>
@@ -60,8 +60,8 @@ The [Installation Guide](/docs/installation-guide) explains where the plugin and
     <img src="/images/pages/mb87126/mb87126-chip.webp" width="600" height="515" loading="lazy" alt="A Roland MB87126A-006 chip, the version of the D-50">
   </figure>
   <div class="csp-chip-text">
-    <p>The reverbs of the DEP-5 come from the <strong>Fujitsu MB87126</strong>, the same chip used in the <strong>Roland D-50</strong>. The DEP-5 and its sibling bring the gritty and lush reverb algorithms of the D-50 to your audio tracks.</p>
-    <p>The chip runs a 160 steps program from an internal ROM, featuring a 28 bit accumulator, 4 sum result and DRAM read registers, a 24x12 bit multiplier and 64Kword of 24 bit external delay line DRAM.</p>
+    <p>The reverbs of the DEP-5 come from the <strong>Fujitsu MB87126</strong>, the same chip used in the <strong>Roland D-50</strong>. CandyVerb brings the gritty and lush reverb algorithms of the D-50 to your audio tracks.</p>
+    <p>The chip runs a 160 step program from an internal ROM, featuring a 28 bit accumulator, 4 sum result and DRAM read registers, a 24x12 bit multiplier and 64Kword of 24 bit external delay line DRAM.</p>
     <p>After fully reverse engineering it, we rewrote the MB87126 behavior into a native implementation, to give you better performance while keeping 100% accuracy to the original.</p>
   </div>
 </div>

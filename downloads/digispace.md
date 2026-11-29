@@ -47,7 +47,7 @@ The [Installation Guide](/docs/installation-guide) explains where the plugin and
 <div class="analog-row analog-row-flip">
   <div class="analog-path-text">
     <p>DigiSpace emulates the RE-3 down to the analog and digital level. It runs the original firmware running on the MCS-96 CPU and emulates the custom reverb (MB87126) DSP chip. The emulation was done by decapping and analyzing the chip through microscope pictures.</p>
-    <p>For preserve the original gritty and dark sound, the plugin also emulates the pre/de-emphasis stages, the successive approximation ADC and reconstruction filters, developed from SPICE simulation, audio measurement and lots of manual A/B audio comparisons.</p>
+    <p>To preserve the original gritty and dark sound, the plugin also emulates the pre/de-emphasis stages, the successive approximation ADC and reconstruction filters, developed from SPICE simulation, audio measurement and lots of manual A/B audio comparisons.</p>
   </div>
   <figure class="analog-photo">
     <a href="/images/pages/digispace/re-3-board.webp"><img src="/images/pages/digispace/re-3-board.webp" width="1400" height="968" loading="lazy" alt="The main board of a Roland RE-3, with the firmware EPROMs marked A and B at the bottom left"></a>
@@ -61,7 +61,7 @@ The [Installation Guide](/docs/installation-guide) explains where the plugin and
   </figure>
   <div class="csp-chip-text">
     <p>The reverbs of the RE-3 come from the <strong>Fujitsu MB87126</strong>, the same chip used in the D-50, DEP-5 and DEP-3.</p>
-    <p>The chip runs a 160 steps program from an internal ROM, featuring a 28 bit accumulator, 4 sum result and DRAM read registers, a 24x12 bit multiplier and 64Kword of 24 bit external delay line DRAM.</p>
+    <p>The chip runs a 160 step program from an internal ROM, featuring a 28 bit accumulator, 4 sum result and DRAM read registers, a 24x12 bit multiplier and 64Kword of 24 bit external delay line DRAM.</p>
     <p>After fully reverse engineering it, we rewrote the MB87126 behavior into a native implementation, to give you better performance while keeping 100% accuracy to the original.</p>
   </div>
 </div>
