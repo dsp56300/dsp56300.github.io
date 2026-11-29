@@ -9,7 +9,7 @@ products:
   - id: DigiSpace
 ---
 
-# DigiSpace: a Roland RE-3 echo emulator
+# DigiSpace – Roland RE-3 echo emulator
 
 DigiSpace is an accurate emulation plugin of the **Roland RE-3 Digital Space Echo**, a rare rack modulated delay/reverb unit that was meant to digitally emulate the other tape echo units from Roland's past. It's the 1U rack version of the even more rare [RE-5](https://www.youtube.com/watch?v=mnOCDnx5Bdc), which sounds identical otherwise. With its "Warmth" knob that controls the modulation, it has a delightfully quirky and lush digital sound, and it's incredibly simple and satifying to use on any type of track.
 

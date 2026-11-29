@@ -12,7 +12,7 @@ products:
     label: BlueGiantFX (effect version)
 ---
 
-# BlueGiant: a Novation Supernova II emulator
+# BlueGiant – Novation Supernova II emulator
 
 BlueGiant emulates the **Novation Supernova II** at the hardware level. It runs the synth's original firmware on an emulated microcontroller and nine Motorola DSP56300 chips, six of them for the 24 voices, so the programs, performances, arpeggiator and effects are those of the Supernova II.
 

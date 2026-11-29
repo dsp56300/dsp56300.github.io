@@ -9,7 +9,7 @@ products:
   - id: NodalRed2x
 ---
 
-# NodalRed2x: a Clavia Nord Lead 2X and Nord Rack 2X emulator
+# NodalRed2x – Clavia Nord Lead 2X and Nord Rack 2X emulator
 
 NodalRed2x emulates the **Clavia Nord Lead 2X and Nord Rack 2X** (not to be confused with the Nord Lead 2) at the hardware level. It runs the synth's original firmware on an emulation of its Motorola DSP56300 hardware, so the sound, the programs and the performances are those of the Nord.
 

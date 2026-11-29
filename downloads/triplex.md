@@ -14,7 +14,7 @@ products:
     hardware: Roland SDX-330
 ---
 
-# Triplex: Roland SRV-330, SDE-330 and SDX-330 emulators
+# Triplex – Roland SRV-330, SDE-330 and SDX-330 emulators
 
 Triplex is an accurate emulation plugin of the **Roland SRV-330**, **SDE-330** and **SDX-330** effect units, regarded as some of the best sounding reverb, delay and chorus units that Roland ever produced. Put it on vocals, piano, guitar, drums, synths or more, we love every preset in those units and we hope you'll do too.
 

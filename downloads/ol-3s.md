@@ -11,7 +11,7 @@ products:
   - id: OL-3S
 ---
 
-# OL-3S: a Boss SE-70 multi-effects emulator
+# OL-3S – Boss SE-70 multi-effects emulator
 
 OL-3S is an accurate emulation plugin of the **Boss SE-70 Super Effects Processor**, a small half-rack effect unit packed with loads of different effects: lush reverb, choruses and phasers, powerful distortions, flexible pitch shifts, vocoder, guitar synths and more! There is a reason why many guitarist, like Scott Henderson, kept one of those until recently in their touring rack.
 

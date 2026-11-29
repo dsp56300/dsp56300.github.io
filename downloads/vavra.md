@@ -12,7 +12,7 @@ products:
     label: VavraFX (effect version)
 ---
 
-# Vavra: a Waldorf microQ emulator
+# Vavra – Waldorf microQ emulator
 
 Vavra emulates the **Waldorf microQ** at the hardware level. It runs the synth's original firmware on an emulated Motorola DSP56300, so the sound and the factory sounds are those of the microQ.
 

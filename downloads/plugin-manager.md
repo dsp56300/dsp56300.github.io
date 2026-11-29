@@ -5,7 +5,7 @@ layout: default
 permalink: /downloads/plugin-manager
 ---
 
-# TUS Plugin Manager: install and update all our emulators
+# TUS Plugin Manager – install and update all our emulators
 
 The **TUS Plugin Manager** is the easiest way to get our emulators. It downloads them for you, puts every plugin format into the folder your DAW looks in, and **tells you when an update is out and installs it with one click**.
 

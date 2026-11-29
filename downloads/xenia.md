@@ -11,7 +11,7 @@ products:
     label: XeniaFX (effect version)
 ---
 
-# Xenia: a Waldorf Microwave II and XT emulator
+# Xenia – Waldorf Microwave II and XT emulator
 
 Xenia emulates the **Waldorf Microwave II and XT** at the hardware level. It runs the synth's original firmware on an emulated Motorola DSP56300, so the wavetables and the sounds are those of the Microwave.
 

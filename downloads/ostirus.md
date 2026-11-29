@@ -12,7 +12,7 @@ products:
     label: OsTIrusFX (effect version)
 ---
 
-# OsTIrus: an Access Virus TI, TI2 and Snow emulator
+# OsTIrus – Access Virus TI, TI2 and Snow emulator
 
 OsTIrus emulates the **Access Virus TI, TI2 and Snow** at the hardware level. It runs the synth's original firmware on emulated Motorola DSP56300 chips, so the sound, the presets and the effects are those of the Virus.
 

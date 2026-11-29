@@ -12,7 +12,7 @@ products:
     label: GoldfingerFX (effect version)
 ---
 
-# Goldfinger: a Waldorf Q emulator
+# Goldfinger – Waldorf Q emulator
 
 Goldfinger emulates the **Waldorf Q** at the hardware level. It runs the synth's original firmware on an emulated microcontroller and its three Motorola DSP56362 chips, so the oscillators, filters, effects, step sequencer and Multi mode are those of the Q.
 

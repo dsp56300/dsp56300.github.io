@@ -9,7 +9,7 @@ products:
   - id: CandyVerb
 ---
 
-# CandyVerb: a Roland DEP-5 effects processor emulator
+# CandyVerb – Roland DEP-5 effects processor emulator
 
 CandyVerb is an accurate emulation plugin of the **Roland DEP-5 Digital Effects Processor**, a classic reverb/chorus rack unit from 1986. With its lush modulated reverbs on synths, over the top gated reverb on drums, and wide and sweet chorus sounds on guitars, it shaped many 80s records and we hope you'll love its sound and easy to use controls. And what's there not to love about those candy-colored knobs?
 

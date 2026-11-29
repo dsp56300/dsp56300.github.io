@@ -10,7 +10,7 @@ products:
     tool: true
 ---
 
-# TUS Tools: DSPBridge Server
+# TUS Tools – DSPBridge Server
 
 **DSPBridge Server** runs the DSP emulation of our plugins in a separate process, on another computer or on another platform. The plugin in your DAW becomes the editor, and the sound is computed on the server. It is a small program for Windows, macOS and Linux that can host as many emulated devices as the computer's CPU and memory allow.
 

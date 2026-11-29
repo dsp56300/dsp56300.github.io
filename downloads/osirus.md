@@ -12,7 +12,7 @@ products:
     label: OsirusFX (effect version)
 ---
 
-# Osirus: an Access Virus A, B and C emulator
+# Osirus – Access Virus A, B and C emulator
 
 Osirus emulates the **Access Virus A, B and C** at the hardware level. It runs the synth's original firmware on an emulated Motorola DSP56300, so the sound, the presets and the effects are those of the Virus.
 

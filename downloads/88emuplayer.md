@@ -13,7 +13,7 @@ products:
     formats: [Standalone]
 ---
 
-# 88emuPlayer: a MIDI sound module emulator for retro games
+# 88emuPlayer – MIDI sound module emulator for retro games
 
 Low-level, performant and accurate emulation for the Roland **MT-32**, **CM-32L**, **CM-64**, **SC-55**, **SC-88**, **SC-88pro**, **SC-8850** and more!
 
