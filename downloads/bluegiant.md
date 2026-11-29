@@ -1,6 +1,6 @@
 ---
-title: "BlueGiant – Novation Supernova II synthesizer emulator (VST, AU, CLAP, LV2)"
-description: "BlueGiant runs the original firmware of the Novation Supernova II as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "BlueGiant – free Novation Supernova II synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Novation Supernova II emulation: the original firmware on nine emulated DSPs, with its 24 voices, arpeggiator and effects. VST3, AU, CLAP, LV2."
 image: /images/products/bluegiant.jpg
 layout: default
 permalink: /downloads/bluegiant
@@ -23,7 +23,7 @@ BlueGiant emulates the **Novation Supernova II** at the hardware level. It runs 
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download BlueGiant
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

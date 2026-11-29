@@ -21,7 +21,7 @@ Please read these instructions carefully to save our Discord Server from being o
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download DSPBridge Server
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html plugin_notes=false %}
 

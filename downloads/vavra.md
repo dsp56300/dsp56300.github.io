@@ -1,6 +1,6 @@
 ---
-title: "Vavra – Waldorf microQ emulator (VST, AU, CLAP, LV2)"
-description: "Vavra runs the original firmware of the Waldorf microQ as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "Vavra – free Waldorf microQ synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Waldorf microQ emulation: the synth's original firmware on an emulated DSP56300, with its sound and factory presets. VST3, AU, CLAP, LV2."
 image: /images/products/vavra.jpg
 layout: default
 permalink: /downloads/vavra
@@ -23,7 +23,7 @@ Vavra emulates the **Waldorf microQ** at the hardware level. It runs the synth's
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download Vavra
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

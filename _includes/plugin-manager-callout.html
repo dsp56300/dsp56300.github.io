@@ -1,9 +1,9 @@
 {%- comment -%}
-The "get the TUS Plugin Manager" banner, once per page:
+The "get our Plugin Manager" banner, once per page:
 
   {% include plugin-manager-callout.html tagline=true %}
       the home page's heading and text, with the short, dimmed tagline under them
-  {% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+  {% include plugin-manager-callout.html heading="Install it with the Plugin Manager" text=false tagline=true %}
       a product page's: the heading and the tagline only
   {% include plugin-manager-callout.html heading="…" text=some_html %}
 
@@ -13,7 +13,7 @@ anything unrecognised just get the page.
 {%- endcomment -%}
 <aside class="plugin-manager-callout" aria-label="TUS Plugin Manager">
   <div class="plugin-manager-callout-text">
-    <h2>{{ include.heading | default: "Easier download, install and upgrades" }}</h2>
+    <h2>{{ include.heading | default: "Install it with our Plugin Manager" }}</h2>
     {%- capture default_text %}Get the <a href="{{ '/downloads/plugin-manager' | relative_url }}"><strong>TUS Plugin Manager</strong></a>: all our plugins ready to play with one click.{% endcapture %}
     {%- unless include.text == false %}
     <p>{{ include.text | default: default_text }}</p>

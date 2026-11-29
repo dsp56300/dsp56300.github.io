@@ -1,6 +1,6 @@
 ---
-title: "Goldfinger – Waldorf Q synthesizer emulator (VST, AU, CLAP, LV2)"
-description: "Goldfinger runs the original firmware of the Waldorf Q as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "Goldfinger – free Waldorf Q synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Waldorf Q emulation: the original firmware on three emulated DSPs, with the Q's oscillators, filters, effects and step sequencer. VST3, AU, CLAP, LV2."
 image: /images/products/goldfinger.jpg
 layout: default
 permalink: /downloads/goldfinger
@@ -23,7 +23,7 @@ Goldfinger emulates the **Waldorf Q** at the hardware level. It runs the synth's
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download Goldfinger
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

@@ -1,6 +1,6 @@
 ---
-title: "Xenia – Waldorf Microwave II and XT emulator (VST, AU, CLAP, LV2)"
-description: "Xenia runs the original firmware of the Waldorf Microwave II and XT as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "Xenia – free Waldorf Microwave II/XT wavetable synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Waldorf Microwave II and XT emulation, running the original firmware: the real wavetables and sounds. VST3, AU, CLAP, LV2 for Windows, macOS, Linux."
 image: /images/products/xenia.jpg
 layout: default
 permalink: /downloads/xenia
@@ -22,7 +22,7 @@ Xenia emulates the **Waldorf Microwave II and XT** at the hardware level. It run
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download Xenia
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

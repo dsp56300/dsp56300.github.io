@@ -1,6 +1,6 @@
 ---
-title: "CandyVerb – Roland DEP-5 effects processor emulator (VST, AU, CLAP, LV2)"
-description: "CandyVerb runs the original firmware of the Roland DEP-5 Digital Effects Processor as a free VST2, VST3, AU, CLAP and LV2 plugin for Windows, macOS and Linux."
+title: "CandyVerb – free Roland DEP-5 reverb emulator (VST, AU, CLAP)"
+description: "The most accurate free Roland DEP-5 emulation: the lush 80s reverbs, gated drums and chorus of the original, from its firmware. VST3, AU, CLAP, LV2 for Windows, macOS, Linux."
 image: /images/products/candyverb.jpg
 layout: default
 permalink: /downloads/candyverb
@@ -22,7 +22,7 @@ The plugin **sounds exactly like the real hardware**, since it runs the original
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download CandyVerb
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

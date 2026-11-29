@@ -1,6 +1,6 @@
 ---
-title: "Triplex – Roland SRV-330, SDE-330 and SDX-330 emulators (VST, AU, CLAP, LV2)"
-description: "Triplex runs the original firmware of the Roland SRV-330, SDE-330 and SDX-330 as three free VST2, VST3, AU, CLAP and LV2 plugins for Windows, macOS and Linux."
+title: "Triplex – free Roland SRV-330, SDE-330, SDX-330 reverb and delay emulators"
+description: "The most accurate free Roland SRV-330 reverb, SDE-330 delay and SDX-330 Dimensional Expander emulations, running the units' original firmware. VST3, AU, CLAP and LV2 plugins."
 image: /images/products/triplex.jpg
 layout: default
 permalink: /downloads/triplex
@@ -33,7 +33,7 @@ The plugin **sounds exactly like the real hardware**, since it runs the original
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download Triplex
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

@@ -1,6 +1,6 @@
 ---
-title: "DigiSpace – Roland RE-3 Digital Space Echo emulator (VST, AU, CLAP, LV2)"
-description: "DigiSpace runs the original firmware of the Roland RE-3 Digital Space Echo as a free VST2, VST3, AU, CLAP and LV2 plugin for Windows, macOS and Linux."
+title: "DigiSpace – free Roland RE-3 Space Echo emulator (VST, AU, CLAP)"
+description: "The most accurate free Roland RE-3 Digital Space Echo emulation: quirky, lush digital delay and reverb, with its Warmth modulation, from the real firmware. VST3, AU, CLAP, LV2."
 image: /images/products/digispace.jpg
 layout: default
 permalink: /downloads/digispace
@@ -22,7 +22,7 @@ The plugin **sounds exactly like the real hardware**, since it runs the original
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download DigiSpace
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

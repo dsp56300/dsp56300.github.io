@@ -1,6 +1,6 @@
 ---
-title: "Osirus – Access Virus A, B and C emulator (VST, AU, CLAP, LV2)"
-description: "Osirus runs the original firmware of the Access Virus A, B and C as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "Osirus – free Access Virus A, B, C synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Access Virus A, B and C emulation: the original firmware on an emulated DSP56300, so sound, presets and effects are the real Virus. VST3, AU, CLAP, LV2."
 image: /images/products/osirus.jpg
 layout: default
 permalink: /downloads/osirus
@@ -23,7 +23,7 @@ Osirus emulates the **Access Virus A, B and C** at the hardware level. It runs t
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download Osirus
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

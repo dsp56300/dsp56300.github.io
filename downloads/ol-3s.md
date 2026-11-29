@@ -1,6 +1,6 @@
 ---
-title: "OL-3S – Boss SE-70 multi-effects emulator (VST, AU, CLAP, LV2)"
-description: "OL-3S runs the original firmware of the Boss SE-70 Super Effects Processor as a free VST2, VST3, AU, CLAP and LV2 plugin for Windows, macOS and Linux."
+title: "OL-3S – free Boss SE-70 multi-effects emulator (VST, AU, CLAP)"
+description: "The most accurate free Boss SE-70 emulation: the reverbs, choruses, distortions, pitch shifters and vocoder of the multi-effects unit, from its firmware. VST3, AU, CLAP, LV2."
 image: /images/products/ol-3s.jpg
 redirect_from:
   - /downloads/ol3s
@@ -24,7 +24,7 @@ The plugin **sounds exactly like the real hardware**, since it runs the original
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download OL-3S
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

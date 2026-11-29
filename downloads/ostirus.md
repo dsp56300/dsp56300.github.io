@@ -1,6 +1,6 @@
 ---
-title: "OsTIrus – Access Virus TI, TI2 and Snow emulator (VST, AU, CLAP, LV2)"
-description: "OsTIrus runs the original firmware of the Access Virus TI, TI2 and Snow as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "OsTIrus – free Access Virus TI and Snow synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Access Virus TI, TI2 and Snow emulation: the original firmware on emulated DSP56300s, so presets, sound and effects are the real Virus. VST3, AU, CLAP, LV2."
 image: /images/products/ostirus.jpg
 layout: default
 permalink: /downloads/ostirus
@@ -23,7 +23,7 @@ OsTIrus emulates the **Access Virus TI, TI2 and Snow** at the hardware level. It
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download OsTIrus
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

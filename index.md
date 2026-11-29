@@ -1,7 +1,10 @@
 ---
 title: "The Usual Suspects"
+description: "The most accurate free emulation plugins of classic synths and effects, from the Access Virus and Roland JP-8000 to the Boss SE-70, on their original firmware. VST3, AU, CLAP, LV2."
 layout: default
 ---
+
+# Classic synths and effects, as free emulation plugins
 
 {% include product-grid.html %}
 

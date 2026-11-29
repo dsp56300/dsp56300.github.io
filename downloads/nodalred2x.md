@@ -1,6 +1,6 @@
 ---
-title: "NodalRed2x – Clavia Nord Lead 2X and Nord Rack 2X emulator (VST, AU, CLAP, LV2)"
-description: "NodalRed2x runs the original firmware of the Clavia Nord Lead 2X and Nord Rack 2X as a free VST2, VST3, AU, CLAP and LV2 synthesizer plugin for Windows, macOS and Linux."
+title: "NodalRed2x – free Nord Lead 2X synth emulator (VST, AU, CLAP)"
+description: "The most accurate free Clavia Nord Lead 2X and Nord Rack 2X emulation, running the synth's original firmware: its sound, programs and performances. VST3, AU, CLAP, LV2."
 image: /images/products/nodalred2x.jpg
 layout: default
 permalink: /downloads/nodalred2x
@@ -20,7 +20,7 @@ NodalRed2x emulates the **Clavia Nord Lead 2X and Nord Rack 2X** (not to be conf
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download NodalRed2x
 {: #download}
 
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html %}
 

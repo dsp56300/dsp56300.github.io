@@ -1,6 +1,6 @@
 ---
-title: "88emuPlayer – Roland MT-32, SC-55 and SC-88 emulator"
-description: "Play game soundtracks on an emulated Roland MT-32, SC-55 or SC-88. Download 88emuPlayer for Windows, macOS and Linux, hear the modules and connect your game."
+title: "88emuPlayer – free Roland MT-32, SC-55 and SC-88 emulator for retro games"
+description: "The most accurate free Roland MT-32, SC-55 and SC-88 emulator, for DOS game soundtracks and MIDI file playback. For Windows, macOS, Linux and DOSBox Staging."
 image: /images/products/88emuplayer.jpg
 redirect_from:
   - /downloads/88emu
@@ -39,7 +39,7 @@ Since it's derived from silicon analysis and it run the original firmware, it's 
 ## <span class="inline-icon inline-icon-download" aria-hidden="true"></span>Download 88emuPlayer
 {: #download}
   
-{% include plugin-manager-callout.html heading="Install it with the TUS Plugin Manager" text=false tagline=true %}
+{% include plugin-manager-callout.html text=false tagline=true %}
 
 {% include emulator-downloads.html plugin_notes=false %}
 
