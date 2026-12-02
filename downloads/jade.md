@@ -147,3 +147,7 @@ Jade is free software: you can redistribute it and/or modify it under the terms 
 It is the sole responsibility of the user to operate this emulator within the bounds of all applicable laws. Using it with ROM images you are not legally entitled to own is forbidden by copyright law. If you are not legally entitled to use it, please stop using it. This package contains no ROM images.
 
 Roland and the Roland product names in this document are trademarks of Roland Corporation. Jade is an independent project and is not affiliated with, sponsored by or endorsed by Roland.
+
+## Credits
+
+Thanks to [InfoSecDJ](https://infosecdj.net/) for the chip decapping and imaging, [SagaMusix](https://sagamusix.de/) for the initial beta testing and for JDTools, Beely for the UI design (hoping you are doing ok).
