@@ -1676,6 +1676,16 @@
       ]
     },
     {
+      "id": "Jade",
+      "name": "Jade",
+      "description": "Roland JD-990 Emulator",
+      "manufacturer": "Roland",
+      "originalName": "JD-990",
+      "year": 1993,
+      "category": "Romplers",
+      "thumbnail": "https://theusualsuspects.io/installer/Jade_thumbnail.png"
+    },
+    {
       "id": "88emuPlayer",
       "name": "88EmuPlayer",
       "description": "Roland MT-32/Sound Canvas Emulator, standalone player and CLI",
@@ -1684,6 +1694,66 @@
       "year": 1991,
       "category": "Romplers",
       "thumbnail": "https://theusualsuspects.io/installer/88emuPlayer_thumbnail.png"
+    },
+    {
+      "id": "Triplex-R-330",
+      "name": "Triplex-R-330",
+      "description": "Roland SRV-330 Dimensional Space Reverb Emulator",
+      "manufacturer": "Roland",
+      "originalName": "SRV-330",
+      "year": 1993,
+      "category": "Effects",
+      "thumbnail": "https://theusualsuspects.io/installer/Triplex-R-330_thumbnail.png"
+    },
+    {
+      "id": "Triplex-D-330",
+      "name": "Triplex-D-330",
+      "description": "Roland SDE-330 Dimensional Space Delay Emulator",
+      "manufacturer": "Roland",
+      "originalName": "SDE-330",
+      "year": 1993,
+      "category": "Effects",
+      "thumbnail": "https://theusualsuspects.io/installer/Triplex-D-330_thumbnail.png"
+    },
+    {
+      "id": "Triplex-X-330",
+      "name": "Triplex-X-330",
+      "description": "Roland SDX-330 Dimensional Expander Emulator",
+      "manufacturer": "Roland",
+      "originalName": "SDX-330",
+      "year": 1994,
+      "category": "Effects",
+      "thumbnail": "https://theusualsuspects.io/installer/Triplex-X-330_thumbnail.png"
+    },
+    {
+      "id": "OL-3S",
+      "name": "OL-3S",
+      "description": "Boss SE-70 Super Effects Processor Emulator",
+      "manufacturer": "Boss",
+      "originalName": "SE-70",
+      "year": 1993,
+      "category": "Effects",
+      "thumbnail": "https://theusualsuspects.io/installer/OL-3S_thumbnail.png"
+    },
+    {
+      "id": "DigiSpace",
+      "name": "DigiSpace",
+      "description": "Roland RE-3 Digital Space Echo Emulator",
+      "manufacturer": "Roland",
+      "originalName": "RE-3",
+      "year": 1988,
+      "category": "Effects",
+      "thumbnail": "https://theusualsuspects.io/installer/DigiSpace_thumbnail.png"
+    },
+    {
+      "id": "CandyVerb",
+      "name": "CandyVerb",
+      "description": "Roland DEP-5 Digital Effects Processor Emulator",
+      "manufacturer": "Roland",
+      "originalName": "DEP-5",
+      "year": 1986,
+      "category": "Effects",
+      "thumbnail": "https://theusualsuspects.io/installer/CandyVerb_thumbnail.png"
     },
     {
       "id": "DSPBridgeServer",

@@ -51,7 +51,7 @@ A: The goal of this project is to preserve various digital musical instruments a
 | Korg Microkorg | Motorola 56362 | x1 |  |
 | Roland JP8000 | Roland ESP | x4 | released |
 | Roland JP8080 | Roland ESP | x5 | released |
-| Roland JD-990 | 1x Roland EP   1x Roland TVF   2x Roland CSP | x4 | alpha release |
+| Roland JD-990 | 1x Roland EP   1x Roland TVF   2x Roland CSP | x4 | released |
 | Roland SDX/SRV/SDE-330 | Roland CSP | x2 | released |
 | Roland SC-88/Pro/8850 | Roland XP | x1 | released |
 | Roland JV-2080 | Roland XP + Roland CSP | x2 | development |
