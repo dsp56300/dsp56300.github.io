@@ -229,6 +229,17 @@ body {
   text-align: center;
 }
 
+/* A die shot beside its text, in an analog-row (Jade): level with the text, centred again when stacked on phones */
+.analog-row > .chip-die {
+  margin: 0.3em 0 0;
+}
+
+@media (max-width: 700px) {
+  .analog-row > .chip-die {
+    margin: 0 auto;
+  }
+}
+
 /* The parts photo and the VCA chart: two equal columns, so both are the same 4:3 size */
 .analog-row-even {
   grid-template-columns: repeat(2, minmax(0, 1fr));
