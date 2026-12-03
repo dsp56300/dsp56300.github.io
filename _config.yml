@@ -45,6 +45,16 @@ navigation:
         url: /downloads/nodalred2x
       - title: 88EmuPlayer (Sound Canvas, MT-32 and related)
         url: /downloads/88emuplayer
+      - title: Jade (JD-990)
+        url: /downloads/jade
+      - title: Triplex (SRV-330/SDE-330/SDX-330)
+        url: /downloads/triplex
+      - title: OL-3S (SE-70)
+        url: /downloads/ol-3s
+      - title: DigiSpace (RE-3)
+        url: /downloads/digispace
+      - title: CandyVerb (DEP-5)
+        url: /downloads/candyverb
       - title: TUS Tools
         url: /downloads/tus-tools
   - title: Documentation

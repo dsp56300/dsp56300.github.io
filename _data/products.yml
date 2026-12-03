@@ -67,6 +67,47 @@ products:
     hover_video: /images/pages/88emuplayer/intro.mp4
     fit: contain
 
+  - name: Jade
+    hardware: Roland JD-990
+    category: Romplers
+    status: released
+    url: /downloads/jade
+    image: /images/products/jade.jpg
+    hover_image: /images/products/jade-editor.jpg
+    fit: contain
+
+  - name: Triplex
+    hardware: Roland SDE-330 / SRV-330 / SDX-330
+    category: Effects
+    status: released
+    url: /downloads/triplex
+    image: /images/products/triplex.jpg
+    fit: contain
+
+  - name: OL-3S
+    hardware: Boss SE-70
+    category: Effects
+    status: released
+    url: /downloads/ol-3s
+    image: /images/products/ol-3s.jpg
+    align: top
+
+  - name: DigiSpace
+    hardware: Roland RE-3
+    category: Effects
+    status: released
+    url: /downloads/digispace
+    image: /images/products/digispace.jpg
+    fit: contain
+
+  - name: CandyVerb
+    hardware: Roland DEP-5
+    category: Effects
+    status: released
+    url: /downloads/candyverb
+    image: /images/products/candyverb.jpg
+    fit: contain
+
   # Closed alpha
   - name: BlueGiant
     hardware: Novation Supernova II
@@ -79,39 +120,3 @@ products:
     category: Virtual Analog
     status: alpha
     image: /images/products/goldfinger.jpg
-
-  - name: Jade
-    hardware: Roland JD-990
-    category: Romplers
-    status: alpha
-    image: /images/products/jade.jpg
-    hover_image: /images/products/jade-editor.jpg
-    fit: contain
-
-  - name: Triplex
-    hardware: Roland SDE-330 / SRV-330 / SDX-330
-    category: Effects
-    status: alpha
-    image: /images/products/triplex.jpg
-    fit: contain
-
-  - name: OL-3S
-    hardware: Boss SE-70
-    category: Effects
-    status: alpha
-    image: /images/products/ol-3s.jpg
-    align: top
-
-  - name: DigiSpace
-    hardware: Roland RE-3
-    category: Effects
-    status: alpha
-    image: /images/products/digispace.jpg
-    fit: contain
-
-  - name: CandyVerb
-    hardware: Roland DEP-5
-    category: Effects
-    status: alpha
-    image: /images/products/candyverb.jpg
-    fit: contain
