@@ -30,7 +30,7 @@ Since it's derived from silicon analysis and it run the original firmware, it's 
     <tr><th scope="row">U family</th><td>MV-30</td></tr>
     <tr><th scope="row">SC-55 family</th><td>SC-55, SC-55mkII, SC-155, SC-155mkII, SCC-1A, SCB-55, SC-55st, CM-300, SCC-1, RLP-3237</td></tr>
     <tr><th scope="row">SC-88 family</th><td>SC-88, SC-88VL, SC-88Pro, SK-88Pro, SC-880, G-800, VE-GS Pro, SC-8820, SC-8850</td></tr>
-    <tr><th scope="row">JV/XV family</th><td>JV-1080, XV-3080</td></tr>
+    <tr><th scope="row">JV/XV family</th><td>JV-1080, JV-2080, XV-3080</td></tr>
   </tbody>
 </table>
 
