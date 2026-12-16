@@ -120,3 +120,10 @@ products:
     category: Virtual Analog
     status: alpha
     image: /images/products/goldfinger.jpg
+
+  - name: SoniqVX
+    hardware: Ensoniq VFX / VFX-SD / SD-1
+    category: Romplers
+    status: alpha
+    image: /images/products/soniqvx.jpg
+    hover_image: /images/products/soniqvx-sd1.jpg
