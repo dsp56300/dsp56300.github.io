@@ -9,6 +9,7 @@
       "originalName": "Virus",
       "year": 1997,
       "category": "Virtual Analog",
+      "about": "The Virus from the German company Access Music came out in 1997 and became one of the defining virtual analog synthesizers of its time. It computes its oscillators, filters and effects on Motorola DSP56300 chips, and its big, punchy sound was all over trance and electronic music around the turn of the millennium. The Virus B (1999) and Virus C (2002) refined the same design.",
       "thumbnail": "https://theusualsuspects.io/installer/Osirus_thumbnail.png",
       "image": "https://theusualsuspects.io/installer/Osirus_screenshot.png",
       "versions": [
@@ -354,6 +355,7 @@
       "originalName": "Virus TI",
       "year": 2005,
       "category": "Virtual Analog",
+      "about": "The Virus TI (2005) was the next generation of the Access Virus. TI stands for Total Integration: connected over USB, it worked like a plugin in the DAW, with its audio streamed to the computer. It added new oscillator types such as the HyperSaw and wavetables. The TI2 and the compact desktop Snow followed in 2009.",
       "thumbnail": "https://theusualsuspects.io/installer/OsTIrus_thumbnail.png",
       "image": "https://theusualsuspects.io/installer/OsTIrus_screenshot.png",
       "versions": [
@@ -699,6 +701,7 @@
       "originalName": "microQ",
       "year": 2000,
       "category": "Virtual Analog",
+      "about": "The microQ (2000) is Waldorf's compact version of their flagship Q synthesizer. It brought the Q's sound, with virtual analog and wavetable oscillators, filters, effects and deep modulation, into a much smaller and more affordable instrument, made as a rack and as a keyboard.",
       "thumbnail": "https://theusualsuspects.io/installer/Vavra_thumbnail.png",
       "image": "https://theusualsuspects.io/installer/Vavra_screenshot.png",
       "versions": [
@@ -1010,6 +1013,7 @@
       "originalName": "Microwave II",
       "year": 1997,
       "category": "Virtual Analog",
+      "about": "The Microwave II (1997) and Microwave XT (1998) are Waldorf's wavetable synthesizers, descendants of the original Microwave of 1989, which grew out of the PPG Wave. Where the first Microwave had analog filters, the II and XT do everything on a DSP. The XT, a desktop with a knob for nearly every parameter, became a cult classic.",
       "thumbnail": "https://theusualsuspects.io/installer/Xenia_thumbnail.png",
       "image": "https://theusualsuspects.io/installer/Xenia_screenshot.png",
       "versions": [
@@ -1321,6 +1325,7 @@
       "originalName": "Nord Lead 2X",
       "year": 2003,
       "category": "Virtual Analog",
+      "about": "The Swedish company Clavia started the virtual analog era with the red Nord Lead in 1995. The Nord Lead 2 followed in 1997, and the Nord Lead 2X and Nord Rack 2X (2003) are its last update, with more polyphony and memory. Fast, punchy and made for playing live, it was a favourite on stage and in the studio.",
       "thumbnail": "https://theusualsuspects.io/installer/NodalRed2x_thumbnail.png",
       "image": "https://theusualsuspects.io/installer/NodalRed2x_screenshot.png",
       "versions": [
@@ -1485,6 +1490,7 @@
       "originalName": "JP-8000",
       "year": 1996,
       "category": "Virtual Analog",
+      "about": "The JP-8000 (1996) was Roland's first virtual analog synthesizer, its name a nod to the Jupiter-8. One of its waveforms, the Supersaw, a stack of detuned sawtooth waves, became the signature sound of trance. The JP-8080 (1998) is its rack version, with additions such as a vocoder.",
       "thumbnail": "https://theusualsuspects.io/installer/JE8086_thumbnail.png",
       "image": "https://theusualsuspects.io/installer/JE8086_screenshot.png",
       "versions": [
@@ -1683,6 +1689,7 @@
       "originalName": "JD-990",
       "year": 1993,
       "category": "Romplers",
+      "about": "The JD-990 Super JD (1993) is the rack version of Roland's JD-800 synthesizer of 1991, with more waveforms and a slot for SR-JV80 expansion boards. Its bright, hi-fi sounds defined much of the dance music of the 1990s.",
       "thumbnail": "https://theusualsuspects.io/installer/Jade_thumbnail.png"
     },
     {
@@ -1693,6 +1700,7 @@
       "originalName": "Sound Canvas",
       "year": 1991,
       "category": "Romplers",
+      "about": "Roland's MT-32 (1987) and Sound Canvas SC-55 (1991) were the sound modules many PC games of the late 80s and the 90s were composed for, and the SC-55 became the reference sound of General MIDI. 88emuPlayer plays those soundtracks the way their composers heard them.",
       "thumbnail": "https://theusualsuspects.io/installer/88emuPlayer_thumbnail.png"
     },
     {
@@ -1703,6 +1711,7 @@
       "originalName": "SRV-330",
       "year": 1993,
       "category": "Effects",
+      "about": "The SRV-330 Dimensional Space Reverb (1993) is the reverb of Roland's 330 series of 1U studio effects, together with the SDE-330 delay and the SDX-330. They are regarded as some of the best sounding reverb, delay and chorus units Roland ever made.",
       "thumbnail": "https://theusualsuspects.io/installer/Triplex-R-330_thumbnail.png"
     },
     {
@@ -1713,6 +1722,7 @@
       "originalName": "SDE-330",
       "year": 1993,
       "category": "Effects",
+      "about": "The SDE-330 Dimensional Space Delay (1993) is the delay of Roland's 330 series of 1U studio effects, together with the SRV-330 reverb and the SDX-330. They are regarded as some of the best sounding reverb, delay and chorus units Roland ever made.",
       "thumbnail": "https://theusualsuspects.io/installer/Triplex-D-330_thumbnail.png"
     },
     {
@@ -1723,6 +1733,7 @@
       "originalName": "SDX-330",
       "year": 1994,
       "category": "Effects",
+      "about": "The SDX-330 Dimensional Expander (1994) is the chorus of Roland's 330 series of 1U studio effects, together with the SRV-330 reverb and the SDE-330 delay. They are regarded as some of the best sounding reverb, delay and chorus units Roland ever made.",
       "thumbnail": "https://theusualsuspects.io/installer/Triplex-X-330_thumbnail.png"
     },
     {
@@ -1733,6 +1744,7 @@
       "originalName": "SE-70",
       "year": 1993,
       "category": "Effects",
+      "about": "The Boss SE-70 Super Effects Processor (1993) is a half-rack unit packed with effects: lush reverbs, choruses and phasers, distortions, pitch shifters, a vocoder, guitar synths and more. Guitarists such as Scott Henderson kept one in their touring rack for decades.",
       "thumbnail": "https://theusualsuspects.io/installer/OL-3S_thumbnail.png"
     },
     {
@@ -1743,6 +1755,7 @@
       "originalName": "RE-3",
       "year": 1988,
       "category": "Effects",
+      "about": "The RE-3 Digital Space Echo (1988) is a rare 1U rack delay and reverb in which Roland recreated its tape echoes, such as the famous RE-201 Space Echo, digitally. It is the rack version of the even rarer RE-5. Its Warmth knob controls the modulation and gives it a quirky, lush digital sound.",
       "thumbnail": "https://theusualsuspects.io/installer/DigiSpace_thumbnail.png"
     },
     {
@@ -1753,6 +1766,7 @@
       "originalName": "DEP-5",
       "year": 1986,
       "category": "Effects",
+      "about": "The DEP-5 Digital Effects Processor (1986) is a classic Roland reverb and chorus rack unit. Its lush modulated reverbs on synths, gated reverbs on drums and wide choruses on guitars shaped many records of the 1980s. Its candy-coloured knobs gave the plugin its name.",
       "thumbnail": "https://theusualsuspects.io/installer/CandyVerb_thumbnail.png"
     },
     {
