@@ -73,6 +73,7 @@ products:
     status: released
     url: /downloads/goldfinger
     image: /images/products/goldfinger.jpg
+    icon: /images/products/icons/goldfinger.png
 
   - name: BlueGiant
     hardware: Novation Supernova II
@@ -80,6 +81,7 @@ products:
     status: released
     url: /downloads/bluegiant
     image: /images/products/bluegiant.jpg
+    icon: /images/products/icons/bluegiant.png
 
   - name: Jade
     hardware: Roland JD-990
