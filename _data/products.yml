@@ -108,22 +108,24 @@ products:
     image: /images/products/candyverb.jpg
     fit: contain
 
-  # Closed alpha
   - name: BlueGiant
     hardware: Novation Supernova II
     category: Virtual Analog
-    status: alpha
+    status: released
+    url: /downloads/bluegiant
     image: /images/products/bluegiant.jpg
 
   - name: Goldfinger
     hardware: Waldorf Q
     category: Virtual Analog
-    status: alpha
+    status: released
+    url: /downloads/goldfinger
     image: /images/products/goldfinger.jpg
 
   - name: SoniqVX
     hardware: Ensoniq VFX / VFX-SD / SD-1
     category: Romplers
-    status: alpha
+    status: released
+    url: /downloads/soniqvx
     image: /images/products/soniqvx.jpg
     hover_image: /images/products/soniqvx-sd1.jpg

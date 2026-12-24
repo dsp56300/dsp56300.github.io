@@ -37,12 +37,18 @@ navigation:
         url: /downloads/ostirus
       - title: Vavra (microQ)
         url: /downloads/vavra
+      - title: Goldfinger (Q)
+        url: /downloads/goldfinger
       - title: Xenia (MW II/XT)
         url: /downloads/xenia
       - title: JE8086 (JP-8000/JP-8080)
         url: /downloads/je8086
       - title: NodalRed2x (Nord Lead)
         url: /downloads/nodalred2x
+      - title: BlueGiant (Supernova II)
+        url: /downloads/bluegiant
+      - title: SoniqVX (VFX, VFX-SD, SD-1)
+        url: /downloads/soniqvx
       - title: Jade (JD-990)
         url: /downloads/jade
       - title: 88EmuPlayer (Sound Canvas, MT-32 and related)
