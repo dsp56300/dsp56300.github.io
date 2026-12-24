@@ -1770,6 +1770,39 @@
       "thumbnail": "https://theusualsuspects.io/installer/CandyVerb_thumbnail.png"
     },
     {
+      "id": "Goldfinger",
+      "name": "Goldfinger",
+      "description": "Waldorf Q Emulator",
+      "manufacturer": "Waldorf",
+      "originalName": "Q",
+      "year": 1999,
+      "category": "Virtual Analog",
+      "about": "The Q from the German company Waldorf came out in 1999. A virtual analog synthesizer built on three Motorola DSP56300 chips, it combines a flexible modulation matrix, a step sequencer and extensive effects, and is known for its crisp and aggressive sound.",
+      "thumbnail": "https://theusualsuspects.io/installer/Goldfinger_thumbnail.png"
+    },
+    {
+      "id": "BlueGiant",
+      "name": "BlueGiant",
+      "description": "Novation Supernova II Emulator",
+      "manufacturer": "Novation",
+      "originalName": "Supernova II",
+      "year": 1999,
+      "category": "Virtual Analog",
+      "about": "The Supernova II from the British company Novation came out in 1999 as the successor of the Supernova. With up to 48 voices, eight parts with their own effects and a big front panel, it was one of the most powerful virtual analog synthesizers of its time.",
+      "thumbnail": "https://theusualsuspects.io/installer/BlueGiant_thumbnail.png"
+    },
+    {
+      "id": "SoniqVX",
+      "name": "SoniqVX",
+      "description": "Ensoniq VFX/VFX-SD/SD-1 Emulator",
+      "manufacturer": "Ensoniq",
+      "originalName": "VFX",
+      "year": 1989,
+      "category": "Romplers",
+      "about": "The VFX from the American company Ensoniq (1989) combines sampled waveforms with transwaves, which sweep through a sound as it plays, and has a built-in effects processor. Its successors, the VFX-SD and the SD-1, added a sequencer and a disk drive.",
+      "thumbnail": "https://theusualsuspects.io/installer/SoniqVX_thumbnail.png"
+    },
+    {
       "id": "DSPBridgeServer",
       "slug": "dspbridge",
       "name": "DSP Bridge Server",
