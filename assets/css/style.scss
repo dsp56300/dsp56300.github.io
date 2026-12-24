@@ -985,7 +985,75 @@ a.product-card:hover {
 }
 
 .product-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
   padding: 0.8em 1em 1em;
+}
+
+.product-text {
+  min-width: 0;
+}
+
+/* App icons before the name; several overlap (Triplex) */
+.product-icons,
+.page-title-icons {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.product-icon {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.product-icon + .product-icon {
+  margin-left: -26px;
+}
+
+.product-alpha .product-icon {
+  filter: brightness(0.6);
+}
+
+/* Product page title with the app icon(s) */
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-bottom: 20px;
+}
+
+.page-title h1 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.page-title-icons {
+  gap: 8px;
+}
+
+.page-title-icons img {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 600px) {
+  .page-title {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-title-icons img {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+  }
 }
 
 #main_content .product-name {

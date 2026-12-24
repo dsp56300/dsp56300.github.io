@@ -29,8 +29,11 @@
           {% if p.status == "alpha" %}<div class="product-alpha-overlay"><span>currently in alpha</span></div>{% endif %}
         </div>
         <div class="product-info">
-          <h3 class="product-name">{{ p.name }}</h3>
-          <p class="product-hardware">{% if p.hardware %}{{ p.hardware }}{% else %}Details coming soon{% endif %}</p>
+          {% if p.icon %}<div class="product-icons">{% for icon in p.icon %}<img class="product-icon" src="{{ icon | relative_url }}" alt="" width="44" height="44" loading="lazy">{% endfor %}</div>{% endif %}
+          <div class="product-text">
+            <h3 class="product-name">{{ p.name }}</h3>
+            <p class="product-hardware">{% if p.hardware %}{{ p.hardware }}{% else %}Details coming soon{% endif %}</p>
+          </div>
         </div>
       {% if url %}</a>{% else %}</div>{% endif %}
       {% endfor %}

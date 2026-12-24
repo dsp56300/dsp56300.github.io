@@ -72,14 +72,14 @@ A: The goal of this project is to preserve various digital musical instruments a
 | BOSS SX-700 | Roland ESP | x1 | development |
 | BOSS GT-5 | Roland ESP | x1 | research |
 | BOSS VF-1 | Roland ESP | x1 | development |
-| Ensoniq VFX/VFXsd/SD-1 | 1x Ensoniq OTIS   1x Ensoniq ES5510 | x2 | development |
+| Ensoniq VFX/VFXsd/SD-1 | 1x Ensoniq OTIS   1x Ensoniq ES5510 | x2 | released |
 | Ensoniq DP/4 DP/4+ | Ensoniq ES5510 | x4 | development |
 | Ensoniq TS-10/12 | 1x Ensoniq OTTO   1x Ensoniq ES5510 | x2 | development |
 | Ensoniq MR-Rack | 2x Ensoniq OTTO   1x Ensoniq ES5511 | x3 | development |
 | Ensoniq Fizmo | 1x Ensoniq OTTO48   1x Ensoniq ES5511 | x3 | development |
 | Yamaha VL-1 | Yamaha DSP-V |  | research |
 | Yamaha EX-5 | Yamaha SWP30 |  | research |
-| Yamaha SY-99 |  |  | research |
+| Yamaha SY99 | 2x Yamaha EGM   2x Yamaha OPS3   2x Yamaha M3   2x Yamaha DSP2 | x8 | released |
 | Yamaha SPX-90 |  |  | research |
 | Yamaha AN1x | Yamaha VOP + MEG |  | research |
 | PPG Wave 2.3 |  |  | research |

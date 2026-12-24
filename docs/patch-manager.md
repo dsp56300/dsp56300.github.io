@@ -23,7 +23,7 @@ permalink: /docs/patch-manager
 
 The **Patch Manager** is the central hub for organizing, browsing, and managing presets across all Gearmulator emulations. It replaces the earlier Preset Browser with a modern database-driven approach — instead of navigating banks and files on disk, you work with **categories**, **tags**, and **favourites** to find and organize your sounds.
 
-The Patch Manager is part of the plugin itself and can be accessed by clicking **Presets** (Osirus), **Patches** (Vavra, Goldfinger), **Browse** (BlueGiant), or **Browser** (OsTIrus, Xenia, NodalRed2x, JE-8086, OL-3S, Triplex, SoniqVX) depending on which emulator you are using.
+The Patch Manager is part of the plugin itself and can be accessed by clicking **Presets** (Osirus), **Patches** (Vavra, Goldfinger), **Browse** (BlueGiant), or **Browser** (OsTIrus, Xenia, NodalRed2x, JE-8086, OL-3S, Triplex, SoniqVX, FLV99) depending on which emulator you are using.
 
 ![](/images/posts/patch-manager-introduction/image-11.png)
 
@@ -54,6 +54,12 @@ The Patch Manager can import presets from a wide range of file formats:
 **SoniqVX (Ensoniq VFX / VFX-SD / SD-1):**
 - `.syx` / `.mid` — single program and bulk program dumps
 - Ensoniq floppy disk images, 800 KB raw images or `.hfe`: the programs in the program, preset, sequence and SysEx files on the disk
+
+**FLV99 (Yamaha SY99):**
+- `.syx` / `.mid` — SY99 SysEx dumps
+- SY99 and SY77 disk files and voice card images; the samples of SY99 "all data" files come with their voices
+- TX16W setups, as voices on multi-sample waveforms, with their waves
+- Floppy images and `.zip` / `.imz` archives of any of these. A sample set larger than a disk finds its next disks in the same archive or folder
 
 **NodalRed2x (Nord Lead):**
 - `.syx` / `.mid` — Nord Lead 1/2/2x preset and performance dumps

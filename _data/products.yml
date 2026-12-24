@@ -6,6 +6,8 @@
 # align:    top to crop a tall image from the bottom only (default: centered)
 # hover_image: optional second image shown while the card is hovered
 # hover_video: optional muted video played while the card is hovered
+# icon:     optional square app icon, 128px, shown before the name on the card and
+#           before the title of the product's page (url); a list shows several
 
 # Where closed alpha cards link to
 alpha_url: https://discord.gg/WJ9cxySnsM
@@ -13,6 +15,7 @@ alpha_url: https://discord.gg/WJ9cxySnsM
 categories:
   - Virtual Analog
   - Romplers
+  - FM
   - Effects
 
 products:
@@ -22,6 +25,7 @@ products:
     status: released
     url: /downloads/osirus
     image: /images/products/osirus.jpg
+    icon: /images/products/icons/osirus.png
 
   - name: OsTIrus
     hardware: Access Virus TI/TI2/Snow
@@ -29,6 +33,7 @@ products:
     status: released
     url: /downloads/ostirus
     image: /images/products/ostirus.jpg
+    icon: /images/products/icons/ostirus.png
 
   - name: JE-8086
     hardware: Roland JP-8000
@@ -36,6 +41,7 @@ products:
     status: released
     url: /downloads/je8086
     image: /images/products/je8086.jpg
+    icon: /images/products/icons/je8086.png
 
   - name: Nodal Red 2x
     hardware: Clavia Nord Lead/Rack 2x
@@ -43,6 +49,7 @@ products:
     status: released
     url: /downloads/nodalred2x
     image: /images/products/nodalred2x.jpg
+    icon: /images/products/icons/nodalred2x.png
 
   - name: Xenia
     hardware: Waldorf Microwave II/XT
@@ -50,6 +57,7 @@ products:
     status: released
     url: /downloads/xenia
     image: /images/products/xenia.jpg
+    icon: /images/products/icons/xenia.png
 
   - name: Vavra
     hardware: Waldorf microQ
@@ -57,63 +65,7 @@ products:
     status: released
     url: /downloads/vavra
     image: /images/products/vavra.jpg
-
-  - name: Jade
-    hardware: Roland JD-990
-    category: Romplers
-    status: released
-    url: /downloads/jade
-    image: /images/products/jade.jpg
-    hover_image: /images/products/jade-editor.jpg
-    fit: contain
-
-  - name: 88EmuPlayer
-    hardware: Roland Sound Canvas, MT-32 and related
-    category: Romplers
-    status: released
-    url: /downloads/88emuplayer
-    image: /images/products/88emuplayer.jpg
-    hover_video: /images/pages/88emuplayer/intro.mp4
-    fit: contain
-
-  - name: Triplex
-    hardware: Roland SDE-330 / SRV-330 / SDX-330
-    category: Effects
-    status: released
-    url: /downloads/triplex
-    image: /images/products/triplex.jpg
-    align: top
-
-  - name: OL-3S
-    hardware: Boss SE-70
-    category: Effects
-    status: released
-    url: /downloads/ol-3s
-    image: /images/products/ol-3s.jpg
-    align: top
-
-  - name: DigiSpace
-    hardware: Roland RE-3
-    category: Effects
-    status: released
-    url: /downloads/digispace
-    image: /images/products/digispace.jpg
-    fit: contain
-
-  - name: CandyVerb
-    hardware: Roland DEP-5
-    category: Effects
-    status: released
-    url: /downloads/candyverb
-    image: /images/products/candyverb.jpg
-    fit: contain
-
-  - name: BlueGiant
-    hardware: Novation Supernova II
-    category: Virtual Analog
-    status: released
-    url: /downloads/bluegiant
-    image: /images/products/bluegiant.jpg
+    icon: /images/products/icons/vavra.png
 
   - name: Goldfinger
     hardware: Waldorf Q
@@ -122,10 +74,87 @@ products:
     url: /downloads/goldfinger
     image: /images/products/goldfinger.jpg
 
+  - name: BlueGiant
+    hardware: Novation Supernova II
+    category: Virtual Analog
+    status: released
+    url: /downloads/bluegiant
+    image: /images/products/bluegiant.jpg
+
+  - name: Jade
+    hardware: Roland JD-990
+    category: Romplers
+    status: released
+    url: /downloads/jade
+    image: /images/products/jade.jpg
+    icon: /images/products/icons/jade.png
+    hover_image: /images/products/jade-editor.jpg
+    fit: contain
+
+  - name: 88EmuPlayer
+    hardware: Roland MT-32, SC-55, SC-88 and related
+    category: Romplers
+    status: released
+    url: /downloads/88emuplayer
+    image: /images/products/88emuplayer.jpg
+    icon: /images/products/icons/88emuplayer.png
+    hover_video: /images/pages/88emuplayer/intro.mp4
+    fit: contain
+
   - name: SoniqVX
     hardware: Ensoniq VFX / VFX-SD / SD-1
     category: Romplers
     status: released
     url: /downloads/soniqvx
     image: /images/products/soniqvx.jpg
+    icon: /images/products/icons/soniqvx.png
     hover_image: /images/products/soniqvx-sd1.jpg
+
+  - name: Triplex
+    hardware: Roland SDE-330 / SRV-330 / SDX-330
+    category: Effects
+    status: released
+    url: /downloads/triplex
+    image: /images/products/triplex.jpg
+    icon:
+      - /images/products/icons/triplex-srv330.png
+      - /images/products/icons/triplex-sde330.png
+      - /images/products/icons/triplex-sdx330.png
+    align: top
+
+  - name: OL-3S
+    hardware: Boss SE-70
+    category: Effects
+    status: released
+    url: /downloads/ol-3s
+    image: /images/products/ol-3s.jpg
+    icon: /images/products/icons/ol-3s.png
+    align: top
+
+  - name: DigiSpace
+    hardware: Roland RE-3
+    category: Effects
+    status: released
+    url: /downloads/digispace
+    image: /images/products/digispace.jpg
+    icon: /images/products/icons/digispace.png
+    fit: contain
+
+  - name: CandyVerb
+    hardware: Roland DEP-5
+    category: Effects
+    status: released
+    url: /downloads/candyverb
+    image: /images/products/candyverb.jpg
+    icon: /images/products/icons/candyverb.png
+    fit: contain
+
+  # Closed alpha
+  - name: FLV99
+    hardware: Yamaha SY99
+    category: FM
+    status: alpha
+    url: /downloads/flv99
+    image: /images/products/flv99.jpg
+    icon: /images/products/icons/flv99.png
+    align: top

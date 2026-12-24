@@ -1682,6 +1682,26 @@
       ]
     },
     {
+      "id": "Goldfinger",
+      "name": "Goldfinger",
+      "description": "Waldorf Q Emulator",
+      "manufacturer": "Waldorf",
+      "originalName": "Q",
+      "year": 1999,
+      "category": "Virtual Analog",
+      "thumbnail": "https://theusualsuspects.io/installer/Goldfinger_thumbnail.png"
+    },
+    {
+      "id": "BlueGiant",
+      "name": "BlueGiant",
+      "description": "Novation Supernova II Emulator",
+      "manufacturer": "Novation",
+      "originalName": "Supernova II",
+      "year": 2000,
+      "category": "Virtual Analog",
+      "thumbnail": "https://theusualsuspects.io/installer/BlueGiant_thumbnail.png"
+    },
+    {
       "id": "Jade",
       "name": "Jade",
       "description": "Roland JD-990 Emulator",

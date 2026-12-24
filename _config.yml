@@ -53,6 +53,8 @@ navigation:
         url: /downloads/jade
       - title: 88EmuPlayer (Sound Canvas, MT-32 and related)
         url: /downloads/88emuplayer
+      - title: SoniqVX (VFX, VFX-SD, SD-1)
+        url: /downloads/soniqvx
       - title: Triplex (SRV-330, SDE-330, SDX-330)
         url: /downloads/triplex
       - title: OL-3S (SE-70)

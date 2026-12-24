@@ -48,7 +48,13 @@
 
     <div class="container">
       <section id="main_content"{% if page.url contains '/downloads/' %} class="download-page"{% endif %}>
-        {{ content }}
+        {% assign product = site.data.products.products | where: "url", page.url | first %}
+        {% if product.icon %}
+          {% capture icons %}<div class="page-title"><div class="page-title-icons">{% for icon in product.icon %}<img src="{{ icon | relative_url }}" alt="" width="64" height="64">{% endfor %}</div><h1{% endcapture %}
+          {{ content | replace_first: '<h1', icons | replace_first: '</h1>', '</h1></div>' }}
+        {% else %}
+          {{ content }}
+        {% endif %}
       </section>
     </div>
   </body>
