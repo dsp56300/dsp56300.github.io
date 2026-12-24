@@ -81,7 +81,7 @@ SoniqVX is an instrument plugin: load it on an instrument track and play it over
 SoniqVXFX is the effect version: it plays its stereo input through the effect of the current program, and selecting a program changes the effect.
 {% endcomment %}
 
-- **Main page:** the display and its soft buttons work as on the hardware, next to the global volume, tuning and bend range, the program controls and the effect of the current program.
+- **Main page:** the display works as on the hardware, next to the global volume, tuning and bend range, the program controls and the effect of the current program.
 - **Pitch tables and drum maps:** choose Pitch Table or Drum Map in the program controls, and click the button again to edit the table. It takes the place of voices 5 and 6. Drum maps need an SD-1 ROM to play.
 - **Voices:** a program has up to six voices, each with a tab at the top showing its wave. Click a tab to edit the voice: wave, filters, output, LFO, mod mixer and the three envelopes, whose points can be dragged. A double click on a voice's switch solos it, shift-click adds a voice to the edit, and dragging a tab onto another copies its voice.
 - **Patch Select:** the Left, Right and Both keys pick the voices that play, as on the hardware. Right-click a key to latch it and edit its voice mask.
