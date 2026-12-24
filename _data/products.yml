@@ -158,3 +158,12 @@ products:
     image: /images/products/flv99.jpg
     icon: /images/products/icons/flv99.png
     align: top
+
+  - name: Draco
+    hardware: Roland D-70
+    category: Romplers
+    status: alpha
+    image: /images/products/draco.jpg
+    icon: /images/products/icons/draco.png
+    hover_image: /images/products/draco-tone.jpg
+    align: top

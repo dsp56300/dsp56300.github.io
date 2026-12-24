@@ -60,7 +60,7 @@ A: The goal of this project is to preserve various digital musical instruments a
 | Roland MT-32/CM-64 | Roland LA32 | x2 | development |
 | Roland U-220 | 1x Roland LP   1x Roland RCC | x2 | development |
 | Roland R-8M | 1x Roland LP | x1 | development |
-| Roland D-70 | 1x Roland LP   1x Roland TVF   1x Roland RCC | x3 | development |
+| Roland D-70 | 1x Roland LP   1x Roland TVF   1x Roland RCC | x3 | released |
 | Roland V-Synth | Roland ESP | x1 | research |
 | Roland VP-9000 | Roland ESP + Motorola 56362 | x2 | research |
 | Roland RSP-550 | Roland DSP | x2 | development |
