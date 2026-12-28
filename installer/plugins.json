@@ -1808,6 +1808,62 @@
       "name": "DSP Bridge Server",
       "description": "Runs plugin DSP emulation in another process or on another machine",
       "category": "Utility"
+    },
+    {
+      "id": "OsirusTestConsole",
+      "slug": "",
+      "name": "Osirus Test Console",
+      "description": "Command line test tool for Osirus",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/Osirus_thumbnail.png"
+    },
+    {
+      "id": "OsTIrusTestConsole",
+      "slug": "",
+      "name": "OsTIrus Test Console",
+      "description": "Command line test tool for OsTIrus",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/OsTIrus_thumbnail.png"
+    },
+    {
+      "id": "JE8086TestConsole",
+      "slug": "",
+      "name": "JE-8086 Test Console",
+      "description": "Command line test tool for JE-8086",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/JE8086_thumbnail.png"
+    },
+    {
+      "id": "JadeTestConsole",
+      "slug": "",
+      "name": "Jade Test Console",
+      "description": "Command line test tool for Jade",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/Jade_thumbnail.png"
+    },
+    {
+      "id": "VavraPerformanceTest",
+      "slug": "",
+      "name": "Vavra Performance Test",
+      "description": "Command line performance test for Vavra",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/Vavra_thumbnail.png"
+    },
+    {
+      "id": "GoldfingerPerformanceTest",
+      "slug": "",
+      "name": "Goldfinger Performance Test",
+      "description": "Command line performance test for Goldfinger",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/Goldfinger_thumbnail.png"
+    },
+    {
+      "id": "BlueGiantPerformanceTest",
+      "slug": "",
+      "name": "BlueGiant Performance Test",
+      "description": "Command line performance test for BlueGiant",
+      "category": "Utility",
+      "thumbnail": "https://theusualsuspects.io/installer/BlueGiant_thumbnail.png"
     }
   ]
 }
