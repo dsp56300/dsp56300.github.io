@@ -22,6 +22,8 @@ GitHub Pages builds and deploys automatically on push to the default branch.
 
 All site navigation (header dropdowns and links) is defined in the `navigation:` array in `_config.yml`. `_layouts/default.html` renders it via a Liquid loop. To add a page to the nav, add an entry to `_config.yml` — no layout changes needed.
 
+The Downloads menu is split into sections, in the categories and order of `_data/products.yml`: an entry with only `heading: "Romplers"` starts a section, as a heading with a line above it in the menu and as a heading on the `downloads.md` hub page.
+
 Divider lines in dropdown menus use `title: "──────────────"` (no `url:`). The `technical.md` hub page filters these out with `{% unless child.title contains "──" %}`.
 
 ### Two layouts

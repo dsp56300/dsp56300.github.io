@@ -29,40 +29,44 @@ navigation:
   - title: Downloads
     url: /downloads
     children:
+      # Same categories and order as the home page, see _data/products.yml.
+      # An entry with only a heading starts a section.
       - title: TUS Plugin Manager
         url: /downloads/plugin-manager
+      - heading: Virtual Analog
       - title: Osirus (Virus A/B/C)
         url: /downloads/osirus
       - title: OsTIrus (Virus TI)
         url: /downloads/ostirus
-      - title: Vavra (microQ)
-        url: /downloads/vavra
-      - title: Goldfinger (Q)
-        url: /downloads/goldfinger
-      - title: Xenia (MW II/XT)
-        url: /downloads/xenia
-      - title: JE8086 (JP-8000/JP-8080)
-        url: /downloads/je8086
       - title: NodalRed2x (Nord Lead)
         url: /downloads/nodalred2x
       - title: BlueGiant (Supernova II)
         url: /downloads/bluegiant
+      - title: JE8086 (JP-8000/JP-8080)
+        url: /downloads/je8086
+      - title: Xenia (MW II/XT)
+        url: /downloads/xenia
+      - title: Goldfinger (Q)
+        url: /downloads/goldfinger
+      - title: Vavra (microQ)
+        url: /downloads/vavra
+      - heading: Romplers
       - title: SoniqVX (VFX, VFX-SD, SD-1)
         url: /downloads/soniqvx
-      - title: Jade (JD-990)
-        url: /downloads/jade
       - title: 88EmuPlayer (Sound Canvas, MT-32 and related)
         url: /downloads/88emuplayer
-      - title: SoniqVX (VFX, VFX-SD, SD-1)
-        url: /downloads/soniqvx
-      - title: Triplex (SRV-330, SDE-330, SDX-330)
-        url: /downloads/triplex
+      - title: Jade (JD-990)
+        url: /downloads/jade
+      - heading: Effects
       - title: OL-3S (SE-70)
         url: /downloads/ol-3s
-      - title: DigiSpace (RE-3)
-        url: /downloads/digispace
       - title: CandyVerb (DEP-5)
         url: /downloads/candyverb
+      - title: DigiSpace (RE-3)
+        url: /downloads/digispace
+      - title: Triplex (SRV-330, SDE-330, SDX-330)
+        url: /downloads/triplex
+      - heading: Tools
       - title: TUS Tools
         url: /downloads/tus-tools
   - title: Documentation

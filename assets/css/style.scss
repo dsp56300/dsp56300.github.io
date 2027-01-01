@@ -49,6 +49,17 @@ nav .btn {
   background: #222;
 }
 
+.nav-dropdown-heading {
+  margin-top: 0.4em;
+  padding: 0.6em 1em 0.2em;
+  border-top: 1px solid #444;
+  color: #999;
+  font-size: 0.7em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
 .nav-dropdown:hover .nav-dropdown-menu {
   display: block;
 }

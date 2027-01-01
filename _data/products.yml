@@ -1,4 +1,6 @@
 # Products shown on the home page, grouped by category in the order listed here.
+# Within a category they are sorted by the maker of the hardware, then by its year, alphas
+# included, as in the Plugin Manager. The page does not sort: add a product in its place.
 #
 # status:   released | alpha (closed alpha: darkened, labelled, and linked to alpha_url)
 # image:    card image, ~800px wide; leave out to show a placeholder
@@ -35,13 +37,27 @@ products:
     image: /images/products/ostirus.jpg
     icon: /images/products/icons/ostirus.png
 
-  - name: JE-8086
-    hardware: Roland JP-8000
+  - name: Nodal Mod G1
+    hardware: Clavia Nord Modular G1
     category: Virtual Analog
-    status: released
-    url: /downloads/je8086
-    image: /images/products/je8086.jpg
-    icon: /images/products/icons/je8086.png
+    status: alpha
+    image: /images/products/nodalmodg1.jpg
+    icon: /images/products/icons/nodalmodg1.png
+
+  - name: Nodal Mod 1
+    hardware: Clavia Nord Micro Modular
+    category: Virtual Analog
+    status: alpha
+    image: /images/products/nodalmod1.jpg
+    icon: /images/products/icons/nodalmod1.png
+
+  - name: Nodal Red 3
+    hardware: Clavia Nord Lead 3
+    category: Virtual Analog
+    status: alpha
+    image: /images/products/nodalred3.jpg
+    icon: /images/products/icons/nodalred3.png
+    align: top
 
   - name: Nodal Red 2x
     hardware: Clavia Nord Lead/Rack 2x
@@ -51,6 +67,22 @@ products:
     image: /images/products/nodalred2x.jpg
     icon: /images/products/icons/nodalred2x.png
 
+  - name: BlueGiant
+    hardware: Novation Supernova II
+    category: Virtual Analog
+    status: released
+    url: /downloads/bluegiant
+    image: /images/products/bluegiant.jpg
+    icon: /images/products/icons/bluegiant.png
+
+  - name: JE-8086
+    hardware: Roland JP-8000
+    category: Virtual Analog
+    status: released
+    url: /downloads/je8086
+    image: /images/products/je8086.jpg
+    icon: /images/products/icons/je8086.png
+
   - name: Xenia
     hardware: Waldorf Microwave II/XT
     category: Virtual Analog
@@ -58,14 +90,6 @@ products:
     url: /downloads/xenia
     image: /images/products/xenia.jpg
     icon: /images/products/icons/xenia.png
-
-  - name: Vavra
-    hardware: Waldorf microQ
-    category: Virtual Analog
-    status: released
-    url: /downloads/vavra
-    image: /images/products/vavra.jpg
-    icon: /images/products/icons/vavra.png
 
   - name: Goldfinger
     hardware: Waldorf Q
@@ -75,23 +99,31 @@ products:
     image: /images/products/goldfinger.jpg
     icon: /images/products/icons/goldfinger.png
 
-  - name: BlueGiant
-    hardware: Novation Supernova II
+  - name: Vavra
+    hardware: Waldorf microQ
     category: Virtual Analog
     status: released
-    url: /downloads/bluegiant
-    image: /images/products/bluegiant.jpg
-    icon: /images/products/icons/bluegiant.png
+    url: /downloads/vavra
+    image: /images/products/vavra.jpg
+    icon: /images/products/icons/vavra.png
 
-  - name: Jade
-    hardware: Roland JD-990
+  - name: SoniqVX
+    hardware: Ensoniq VFX / VFX-SD / SD-1
     category: Romplers
     status: released
-    url: /downloads/jade
-    image: /images/products/jade.jpg
-    icon: /images/products/icons/jade.png
-    hover_image: /images/products/jade-editor.jpg
-    fit: contain
+    url: /downloads/soniqvx
+    image: /images/products/soniqvx.jpg
+    icon: /images/products/icons/soniqvx.png
+    hover_image: /images/products/soniqvx-sd1.jpg
+
+  - name: Draco
+    hardware: Roland D-70
+    category: Romplers
+    status: alpha
+    image: /images/products/draco.jpg
+    icon: /images/products/icons/draco.png
+    hover_image: /images/products/draco-tone.jpg
+    align: top
 
   - name: 88EmuPlayer
     hardware: Roland MT-32, SC-55, SC-88 and related
@@ -103,25 +135,23 @@ products:
     hover_video: /images/pages/88emuplayer/intro.mp4
     fit: contain
 
-  - name: SoniqVX
-    hardware: Ensoniq VFX / VFX-SD / SD-1
+  - name: Jade
+    hardware: Roland JD-990
     category: Romplers
     status: released
-    url: /downloads/soniqvx
-    image: /images/products/soniqvx.jpg
-    icon: /images/products/icons/soniqvx.png
-    hover_image: /images/products/soniqvx-sd1.jpg
+    url: /downloads/jade
+    image: /images/products/jade.jpg
+    icon: /images/products/icons/jade.png
+    hover_image: /images/products/jade-editor.jpg
+    fit: contain
 
-  - name: Triplex
-    hardware: Roland SDE-330 / SRV-330 / SDX-330
-    category: Effects
-    status: released
-    url: /downloads/triplex
-    image: /images/products/triplex.jpg
-    icon:
-      - /images/products/icons/triplex-srv330.png
-      - /images/products/icons/triplex-sde330.png
-      - /images/products/icons/triplex-sdx330.png
+  - name: FLV99
+    hardware: Yamaha SY99
+    category: FM
+    status: alpha
+    url: /downloads/flv99
+    image: /images/products/flv99.jpg
+    icon: /images/products/icons/flv99.png
     align: top
 
   - name: OL-3S
@@ -133,15 +163,6 @@ products:
     icon: /images/products/icons/ol-3s.png
     align: top
 
-  - name: DigiSpace
-    hardware: Roland RE-3
-    category: Effects
-    status: released
-    url: /downloads/digispace
-    image: /images/products/digispace.jpg
-    icon: /images/products/icons/digispace.png
-    fit: contain
-
   - name: CandyVerb
     hardware: Roland DEP-5
     category: Effects
@@ -151,21 +172,23 @@ products:
     icon: /images/products/icons/candyverb.png
     fit: contain
 
-  # Closed alpha
-  - name: FLV99
-    hardware: Yamaha SY99
-    category: FM
-    status: alpha
-    url: /downloads/flv99
-    image: /images/products/flv99.jpg
-    icon: /images/products/icons/flv99.png
-    align: top
+  - name: DigiSpace
+    hardware: Roland RE-3
+    category: Effects
+    status: released
+    url: /downloads/digispace
+    image: /images/products/digispace.jpg
+    icon: /images/products/icons/digispace.png
+    fit: contain
 
-  - name: Draco
-    hardware: Roland D-70
-    category: Romplers
-    status: alpha
-    image: /images/products/draco.jpg
-    icon: /images/products/icons/draco.png
-    hover_image: /images/products/draco-tone.jpg
+  - name: Triplex
+    hardware: Roland SDE-330 / SRV-330 / SDX-330
+    category: Effects
+    status: released
+    url: /downloads/triplex
+    image: /images/products/triplex.jpg
+    icon:
+      - /images/products/icons/triplex-srv330.png
+      - /images/products/icons/triplex-sde330.png
+      - /images/products/icons/triplex-sdx330.png
     align: top

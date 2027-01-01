@@ -33,7 +33,11 @@
                 <a class="btn nav-dropdown-toggle" href="{{ item.url | relative_url }}">{{ item.title }} ▾</a>
                 <div class="nav-dropdown-menu">
                   {% for child in item.children %}
+                    {% if child.heading %}
+                    <div class="nav-dropdown-heading">{{ child.heading }}</div>
+                    {% else %}
                     <a href="{{ child.url | relative_url }}">{{ child.title }}</a>
+                    {% endif %}
                   {% endfor %}
                 </div>
               </div>

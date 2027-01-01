@@ -40,10 +40,10 @@ A: The goal of this project is to preserve various digital musical instruments a
 | Waldorf Q | 3x Motorola 56362   (2x synth, 1x FX) | x3 | released |
 | Waldorf microQ | Motorola 56362 | x1 | released |
 | Waldorf MW2/XT | Motorola 56303 | x1 | released |
-| Clavia Micro Modular | Motorola 56303 | x1 |  |
-| Clavia Nord Modular | Motorola 56303 | x4 |  |
+| Clavia Micro Modular | Motorola 56303 | x1 | released |
+| Clavia Nord Modular | Motorola 56303 | x4 | released |
 | Clavia Nord Lead 2X | Motorola 56362 @ 120 Mhz | x2 | released |
-| Clavia Nord Lead 3 | Motorola 56362 | x6 | development |
+| Clavia Nord Lead 3 | Motorola 56362 | x6 | released |
 | Novation SuperNova II | 8x Motorola 56362   1x Motorola 56303 | x9 | released |
 | Novation SuperNova | Motorola 56303 | x8 | research |
 | Novation Nova | 5x Motorola 56362   1x Motorola 56303 | x6 | research |
